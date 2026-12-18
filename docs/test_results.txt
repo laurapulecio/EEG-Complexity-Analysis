@@ -1,0 +1,16 @@
+test_entropy_known_distribution (test_core.CoreTests.test_entropy_known_distribution) ... ok
+test_historical_csv_rebuild (test_core.CoreTests.test_historical_csv_rebuild) ... skipped 'Private original workbooks not included'
+test_historical_csv_schema_and_completeness (test_core.CoreTests.test_historical_csv_schema_and_completeness) ... ok
+test_psd_and_bandpass (test_core.CoreTests.test_psd_and_bandpass) ... ok
+test_recording_names_exact (test_core.CoreTests.test_recording_names_exact) ... ok
+test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
+test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
+test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
+test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
+test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequency_label_and_length) ... skipped 'PyWavelets not installed'
+test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... skipped 'PyWavelets not installed'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.620s
+
+OK (skipped=3)

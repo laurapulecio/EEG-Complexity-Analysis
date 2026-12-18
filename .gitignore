@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.DS_Store
+*.icloud
+*.download/
+data/raw/
+results/new/
+*.eeg
+*.fif
+
+# Private source materials: keep local only
+archive/
+figures/historical/
+*.xlsx
