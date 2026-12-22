@@ -9,6 +9,10 @@ test_robust_zero_mad (test_artifact_qc.ArtifactQCTests.test_robust_zero_mad) ...
 test_nonfinite_or_unaligned_input (test_artifacts.EOGRegressionTests.test_nonfinite_or_unaligned_input) ... ok
 test_recover_independent_signal_and_preserve_mean (test_artifacts.EOGRegressionTests.test_recover_independent_signal_and_preserve_mean) ... ok
 test_reject_constant_and_collinear_predictors (test_artifacts.EOGRegressionTests.test_reject_constant_and_collinear_predictors) ... ok
+test_training_feasibility_and_missing_model (test_cohort_qc_extension.ExtensionTests.test_training_feasibility_and_missing_model) ... ok
+test_verify_manifest_and_corruption (test_cohort_qc_extension.ExtensionTests.test_verify_manifest_and_corruption) ... ok
+test_equal_duration_different_starts (test_cohort_qc_extension.IndependentWindowTests.test_equal_duration_different_starts) ... ok
+test_tie_earlier (test_cohort_qc_extension.IndependentWindowTests.test_tie_earlier) ... ok
 test_entropy_known_distribution (test_core.CoreTests.test_entropy_known_distribution) ... ok
 test_historical_csv_rebuild (test_core.CoreTests.test_historical_csv_rebuild) ... skipped 'Private original workbooks not included'
 test_historical_csv_schema_and_completeness (test_core.CoreTests.test_historical_csv_schema_and_completeness) ... ok
@@ -48,6 +52,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 48 tests in 0.498s
+Ran 52 tests in 1.041s
 
 OK (skipped=1)

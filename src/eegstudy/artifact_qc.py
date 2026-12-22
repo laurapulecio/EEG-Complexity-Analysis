@@ -59,3 +59,16 @@ def common_interval(masks,n_epochs):
     midpoint=(len(joint)-n_epochs)/2
     start=min(starts,key=lambda i:(abs(i-midpoint),i))
     return start,start+n_epochs
+
+def independent_intervals(masks,n_epochs):
+    """Sensitivity only: equal fixed duration, choose each condition's center.
+
+    Never concatenate epochs or adapt the duration by condition. Return all
+    intervals only if every condition has a continuous passing interval.
+    No alignment across the distinct recordings is asserted.
+    """
+    m=np.asarray(masks,dtype=bool)
+    if m.ndim!=2 or not m.shape[0] or not 1<=n_epochs<=m.shape[1]:
+        raise ValueError("Invalid condition-by-epoch masks or duration")
+    intervals=[common_interval([row],n_epochs) for row in m]
+    return intervals if all(a is not None for a in intervals) else None

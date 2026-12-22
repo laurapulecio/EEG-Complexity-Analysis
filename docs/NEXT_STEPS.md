@@ -4,7 +4,8 @@
 - [x] Normalize historical observations and preserve row-level provenance.
 - [x] Build modular candidate analysis and test core numerical functions with synthetic signals.
 - [x] Verify CC0 from source metadata; create a version-pinned manifest for all 30 target recordings.
-- [ ] Acquire all 30 recordings (three pilot participants downloaded and verified); complete citation review.
+- [x] Acquire and SHA-256 verify all 30 recordings (90 pinned BrainVision files).
+- [ ] Complete citation and publication terms review.
 - [x] Install MNE and PyWavelets; run available core and wavelet tests (private workbook test skipped in repository copy).
 - [x] Pilot: acquire and verify all three recordings for subject 1010; execute the draft pipeline and generate diagnostic figures.
 - [x] Confirm source-paper ocular-regression method and run the separate subject-1010 EOG sensitivity check.
@@ -12,13 +13,15 @@
 - [x] Extend reference and residual-artifact sensitivity to 1010, 1033 and 1046; verify raw CP1/FCz anomalies and optional missing EMG; compare amplitude-standardized entropy, 50/100/200 bins and matched 30/60 s scaling.
 - [x] Review residual raw plateaus/jumps, EOG, 70–100 Hz/EMG and spatial outliers; implement reviewed epoch exclusion/hold masks and a matched contiguous-window selector; assess Iz reference sensitivity.
 - [x] Compare balanced ocular ICA and revised OLS on blocked holdout; exclude pilot-specific Iz provisionally, pad reviewed probable artifact epochs, implement guarded 20/30 s candidates and temporal permutation-entropy sensitivity.
-- [ ] Resolve guarded vs exploratory selection (no pilot subject retains a guarded matched 30 s; two retain 20 s with revised OLS); independently validate residual ocular correction, reference/exclusions and transient/filter boundary effects.
+- [x] Transfer the frozen automatic QC and balanced ocular fit comparison to the seven remaining participants, with explicit blocked-model and missingness records. No new common-start guarded 20 s candidates.
+- [x] Evaluate same-duration independent-start and localized-reference sensitivities without computing outcomes or changing primary exclusions.
+- [ ] Resolve guarded vs exploratory selection; independently review raw localized/jump advisories and low-variance technical flags in new subjects, ocular correction, reference/exclusions and transient/filter boundary effects.
 - [ ] Confirm channel-level quality rules and reference convention, validate residual artifact handling across conditions/subjects; do not adopt pilot AutoReject (all SED epochs rejected in two participants). Resolve a balanced, continuous-window strategy before cohort inference.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [x] Regenerate pilot PSD and wavelets on the two available guarded matched 20 s excerpts; verify corrected DWT frequency intervals and CWT scale mapping; document preprocessing and window sensitivity and qualitative historical comparison.
 - [x] Implement and test explicit finite-scale R/S, DFA1, Higuchi and legacy comparison; generate synthetic recovery, filter and phase-surrogate controls and document matched 20 s pilot limitations.
 - [ ] Independently validate spectral and temporal-feature parameters and longer windows; establish scientifically defensible primary fit ranges for envelope scaling if longer data permit. Regenerate full cohort figures only after the protocol is established.
-- [ ] Run all ten subjects and create subject-level paired statistical comparisons (avoid pseudoreplication of channels); quantify uncertainty and multiplicity.
+- [ ] Run scientific features using an independently justified cohort protocol only where admissible; subject-level paired statistical comparisons if sufficient independent participants remain (avoid pseudoreplication); quantify uncertainty and multiplicity.
 - [x] Catalog all 44 manuscript versus workbook differences in the old Hurst table with keyed provenance, keep sources separate.
 - [ ] Determine historical discrepancies by raw reproduction or documented source confirmation; no arbitrary replacement of old numbers.
 - [ ] Add clean figures, methods, limitations, citations, dependency lock and a runnable example.

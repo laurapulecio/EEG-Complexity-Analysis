@@ -12,7 +12,7 @@ from reference_review import write_csv
 FS=250.
 EPOCH=5
 
-def run(pilot_root,review_root,out):
+def run(pilot_root,review_root,out,plot=True):
     if out.exists():raise ValueError("Choose fresh output")
     out.mkdir(parents=True)
     montage=mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
@@ -37,7 +37,7 @@ def run(pilot_root,review_root,out):
                     row=dict(subject=subject,condition=c,epoch=ep,channel=names[i],neighbors=";".join(names[j] for j in nb),
                          ptp_uv=float(ptp[i]),ptp_ratio=float(ratio),median_abs_neighbor_r=med,localized_high_amplitude=flag)
                     local.append(row)
-                    if ptp[i]>150:plot_cases.append((subject,c,ep,names[i],i,nb,b.copy(),names))
+                    if plot and ptp[i]>150:plot_cases.append((subject,c,ep,names[i],i,nb,b.copy(),names))
         rows.extend(local)
         persistent=sorted({r["channel"] for r in local if r["localized_high_amplitude"] and
                           sum(q["condition"]==r["condition"] and q["channel"]==r["channel"] and q["localized_high_amplitude"] for q in local)>=3})
@@ -93,4 +93,5 @@ def run(pilot_root,review_root,out):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--pilot-root",required=True,type=Path)
     p.add_argument("--review-root",required=True,type=Path);p.add_argument("--out",required=True,type=Path)
-    a=p.parse_args();run(a.pilot_root,a.review_root,a.out)
+    p.add_argument("--no-plot",action="store_true",help="Skip the potentially very large local montage")
+    a=p.parse_args();run(a.pilot_root,a.review_root,a.out,plot=not a.no_plot)
