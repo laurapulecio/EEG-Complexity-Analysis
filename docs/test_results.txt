@@ -2,6 +2,10 @@ test_corrupt_download_never_materializes (test_acquire.AcquisitionTests.test_cor
 test_corrupt_existing_file_not_overwritten (test_acquire.AcquisitionTests.test_corrupt_existing_file_not_overwritten) ... ok
 test_manifest_covers_cohort (test_acquire.AcquisitionTests.test_manifest_covers_cohort) ... ok
 test_valid_download_and_reuse (test_acquire.AcquisitionTests.test_valid_download_and_reuse) ... ok
+test_matched_contiguous (test_artifact_qc.ArtifactQCTests.test_matched_contiguous) ... ok
+test_padding_no_wrap (test_artifact_qc.ArtifactQCTests.test_padding_no_wrap) ... ok
+test_raw_plateau_and_flat (test_artifact_qc.ArtifactQCTests.test_raw_plateau_and_flat) ... ok
+test_robust_zero_mad (test_artifact_qc.ArtifactQCTests.test_robust_zero_mad) ... ok
 test_nonfinite_or_unaligned_input (test_artifacts.EOGRegressionTests.test_nonfinite_or_unaligned_input) ... ok
 test_recover_independent_signal_and_preserve_mean (test_artifacts.EOGRegressionTests.test_recover_independent_signal_and_preserve_mean) ... ok
 test_reject_constant_and_collinear_predictors (test_artifacts.EOGRegressionTests.test_reject_constant_and_collinear_predictors) ... ok
@@ -25,6 +29,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 25 tests in 0.699s
+Ran 29 tests in 0.704s
 
 OK (skipped=1)

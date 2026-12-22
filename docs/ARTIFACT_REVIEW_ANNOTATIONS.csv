@@ -1,0 +1,11 @@
+subject,condition,epoch,decision,reason
+1010,EO,8,reject_probable,"Raw synchronized 133.5/136.5 uV adjacent-sample jumps at T8/FT8 at 44.7466 s relative to the pilot minute; transient likely non-neural; exact source unknown."
+1033,EC,6,reject_probable,"70-100 Hz transient peaks across temporal/frontal and other channels coincide with EMG burst near 32-33 s; probable muscle contamination."
+1033,SED,6,reject_probable,"P1 abrupt isolated step in residual trace; 165.6 uV p2p, 4.8x neighbor median p2p, median absolute neighbor r 0.07."
+1033,SED,11,reject_probable,"F5 localized slow step-like deflection; 196.3 uV p2p, 7.03x neighbor median p2p, median absolute neighbor r 0.27."
+1046,EO,7,hold_review,"Localized 70-100 Hz burst in FC6 and FC4; no clear isolated simultaneous EMG burst, cause uncertain."
+1046,SED,0,hold_review,"Iz 231.9 uV p2p; localized slow excursion, not replicated to same degree at neighboring electrodes; source uncertain."
+1046,SED,1,hold_review,"Iz 164.5 uV p2p; localized excursion with low neighbor correlation; source uncertain."
+1046,SED,2,hold_review,"Iz 159.8 uV p2p; localized excursion with low neighbor correlation; source uncertain."
+1046,SED,4,hold_review,"Iz 190.9 uV p2p; elevated amplitude, partially shared with neighbors; source uncertain."
+1046,SED,6,hold_review,"Iz 168.9 uV p2p; elevated amplitude, partially shared with neighbors; source uncertain."
