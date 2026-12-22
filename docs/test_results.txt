@@ -18,6 +18,13 @@ test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
 test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
 test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
 test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
+test_balancing_uses_only_eligible (test_ica_qc.ICAQCTests.test_balancing_uses_only_eligible) ... ok
+test_component_rule_and_overflow (test_ica_qc.ICAQCTests.test_component_rule_and_overflow) ... ok
+test_scores_synthetic (test_ica_qc.ICAQCTests.test_scores_synthetic) ... ok
+test_monotonic (test_ordinal.OrdinalTests.test_monotonic) ... ok
+test_scale_shift_and_reverse (test_ordinal.OrdinalTests.test_scale_shift_and_reverse) ... ok
+test_shuffle_same_amplitude_different_temporal_entropy (test_ordinal.OrdinalTests.test_shuffle_same_amplitude_different_temporal_entropy) ... ok
+test_ties_and_insufficient_samples (test_ordinal.OrdinalTests.test_ties_and_insufficient_samples) ... ok
 test_contiguous_epochs_and_runs (test_reference.ReferenceTests.test_contiguous_epochs_and_runs) ... ok
 test_invalid_ref (test_reference.ReferenceTests.test_invalid_ref) ... ok
 test_referencing_mean_and_differentials (test_reference.ReferenceTests.test_referencing_mean_and_differentials) ... ok
@@ -29,6 +36,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 29 tests in 0.704s
+Ran 36 tests in 0.488s
 
 OK (skipped=1)

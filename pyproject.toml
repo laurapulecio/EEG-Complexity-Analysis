@@ -12,6 +12,7 @@ dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "pandas>=2,<3", "openpyxl>=3
 [project.optional-dependencies]
 eeg = ["mne>=1.6,<2", "PyWavelets>=1.5,<2"]
 qc = ["mne>=1.6,<2", "autoreject>=0.4,<0.5"]
+ica = ["mne>=1.6,<2", "python-picard>=0.8,<0.9"]
 
 [project.scripts]
 eeg-study = "eegstudy.cli:main"

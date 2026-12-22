@@ -11,7 +11,8 @@
 - [x] Compare full recorded-scalp reference, inspect representative traces, flag CP1 in sedation, check reference exclusions and held-out ocular regression, and test balanced AutoReject and fixed amplitude screens in subject 1010.
 - [x] Extend reference and residual-artifact sensitivity to 1010, 1033 and 1046; verify raw CP1/FCz anomalies and optional missing EMG; compare amplitude-standardized entropy, 50/100/200 bins and matched 30/60 s scaling.
 - [x] Review residual raw plateaus/jumps, EOG, 70–100 Hz/EMG and spatial outliers; implement reviewed epoch exclusion/hold masks and a matched contiguous-window selector; assess Iz reference sensitivity.
-- [ ] Resolve guarded vs exploratory selection (no pilot subject retains a guarded matched 30 s); assess event-specific ocular correction/ICA alternative, independent review, and transient/filter boundary effects.
+- [x] Compare balanced ocular ICA and revised OLS on blocked holdout; exclude pilot-specific Iz provisionally, pad reviewed probable artifact epochs, implement guarded 20/30 s candidates and temporal permutation-entropy sensitivity.
+- [ ] Resolve guarded vs exploratory selection (no pilot subject retains a guarded matched 30 s; two retain 20 s with revised OLS); independently validate residual ocular correction, reference/exclusions and transient/filter boundary effects.
 - [ ] Confirm channel-level quality rules and reference convention, validate residual artifact handling across conditions/subjects; do not adopt pilot AutoReject (all SED epochs rejected in two participants). Resolve a balanced, continuous-window strategy before cohort inference.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [ ] Regenerate wavelet plots and PSD; compare the corrected analysis to archived results without replacing the latter.
