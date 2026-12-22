@@ -14,10 +14,13 @@ test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
 test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
 test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
 test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
+test_contiguous_epochs_and_runs (test_reference.ReferenceTests.test_contiguous_epochs_and_runs) ... ok
+test_invalid_ref (test_reference.ReferenceTests.test_invalid_ref) ... ok
+test_referencing_mean_and_differentials (test_reference.ReferenceTests.test_referencing_mean_and_differentials) ... ok
 test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequency_label_and_length) ... ok
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 18 tests in 0.782s
+Ran 21 tests in 0.858s
 
 OK (skipped=1)
