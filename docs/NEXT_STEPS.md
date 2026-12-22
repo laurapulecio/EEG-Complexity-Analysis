@@ -3,9 +3,11 @@
 - [x] Preserve primary original scripts, report and numeric result workbooks.
 - [x] Normalize historical observations and preserve row-level provenance.
 - [x] Build modular candidate analysis and test core numerical functions with synthetic signals.
-- [ ] Recover the complete versioned source dataset; review license/citations.
-- [ ] Install MNE and PyWavelets; run full tests.
-- [ ] Pilot: all three recordings for subject 1010; verify channels, units and filter behavior, inspect raw and processed traces, check events/referencing and artifacts.
+- [x] Verify CC0 from source metadata; create a version-pinned manifest for all 30 target recordings.
+- [ ] Acquire all 30 recordings (only the pilot is downloaded so far); complete citation review.
+- [x] Install MNE and PyWavelets; run available core and wavelet tests (private workbook test skipped in repository copy).
+- [x] Pilot: acquire and verify all three recordings for subject 1010; execute the draft pipeline and generate diagnostic figures.
+- [ ] Resolve substantial awake EEG–VEOG correlation/common-mode contamination; inspect montage, raw traces, reference, event/auxiliary metadata and artifacts before full cohort analysis.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [ ] Regenerate wavelet plots and PSD; compare the corrected analysis to archived results without replacing the latter.
 - [ ] Run all ten subjects and create subject-level paired statistical comparisons (avoid pseudoreplication of channels); quantify uncertainty and multiplicity.

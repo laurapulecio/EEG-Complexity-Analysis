@@ -1,3 +1,7 @@
+test_corrupt_download_never_materializes (test_acquire.AcquisitionTests.test_corrupt_download_never_materializes) ... ok
+test_corrupt_existing_file_not_overwritten (test_acquire.AcquisitionTests.test_corrupt_existing_file_not_overwritten) ... ok
+test_manifest_covers_cohort (test_acquire.AcquisitionTests.test_manifest_covers_cohort) ... ok
+test_valid_download_and_reuse (test_acquire.AcquisitionTests.test_valid_download_and_reuse) ... ok
 test_entropy_known_distribution (test_core.CoreTests.test_entropy_known_distribution) ... ok
 test_historical_csv_rebuild (test_core.CoreTests.test_historical_csv_rebuild) ... skipped 'Private original workbooks not included'
 test_historical_csv_schema_and_completeness (test_core.CoreTests.test_historical_csv_schema_and_completeness) ... ok
@@ -7,10 +11,10 @@ test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
 test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
 test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
 test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
-test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequency_label_and_length) ... skipped 'PyWavelets not installed'
-test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... skipped 'PyWavelets not installed'
+test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequency_label_and_length) ... ok
+test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.620s
+Ran 15 tests in 0.602s
 
-OK (skipped=3)
+OK (skipped=1)

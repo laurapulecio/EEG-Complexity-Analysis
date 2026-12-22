@@ -6,7 +6,7 @@ An EEG signal-processing and nonlinear time-series analysis project examining te
 
 ## Data
 
-The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds005620/versions/1.0.0), DOI [10.18112/openneuro.ds005620.v1.0.0](https://doi.org/10.18112/openneuro.ds005620.v1.0.0). This draft contains no raw signals. Download the source dataset and place it in `data/raw/` or pass its location explicitly. Preserve the BrainVision .vhdr/.vmrk/.eeg triplets. See [data instructions](data/README.md). Confirm the dataset citation, license and participant-use terms before public release.
+The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds005620/versions/1.0.0), DOI [10.18112/openneuro.ds005620.v1.0.0](https://doi.org/10.18112/openneuro.ds005620.v1.0.0). This draft contains no raw signals. Download selected recordings with the SHA-256-verified acquisition script (see below). Preserve the BrainVision .vhdr/.vmrk/.eeg triplets. The tagged source metadata identifies CC0; the software license for this project remains undecided. See [data instructions](data/README.md). Confirm the dataset citation, license and participant-use terms before public release.
 
 ## What is currently reproducible?
 
@@ -15,11 +15,11 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | Historical Excel to tidy CSV (900 observations) | Verified and tested |
 | Signal-processing and scaling code on synthetic signals | Tested |
 | BrainVision file discovery and basic byte-size checks | Tested on synthetic files |
-| Full EEG reanalysis | Implemented as a draft; not run on real recordings |
-| DWT and Morlet CWT | Helpers implemented; dependency and validation pending |
+| Real EEG reanalysis | Pilot subject 1010 executed; cohort and scientific validation pending |
+| DWT and Morlet CWT | Synthetic tests passed; pilot plots generated; interpretation pending |
 | Statistical inference and paper reconciliation | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md) and [first real-data pilot](docs/PILOT_1010.md).
 
 ## Setup
 
@@ -43,10 +43,17 @@ Rebuild historical results into a separate directory (requires the three origina
 eeg-study historical --out results/new/historical-check
 ```
 
+Acquire and verify the three recordings for the first subject (858 MB; no account required):
+
+```bash
+python scripts/acquire_data.py --subjects 1010
+python scripts/acquire_data.py --subjects 1010 --verify-only
+```
+
 Check recording completeness before analysis:
 
 ```bash
-eeg-study inventory --data-root data/raw
+eeg-study inventory --data-root data/raw --subjects 1010
 ```
 
 Run only the first subject to verify the experimental pipeline:
@@ -55,12 +62,13 @@ Run only the first subject to verify the experimental pipeline:
 eeg-study analyze --data-root data/raw --subjects 1010 --out results/new/pilot
 ```
 
-The analysis command refuses to overwrite an existing output directory. A successful run saves exploratory metrics and a run configuration manifest. It does not implement artifact rejection or validate scientific conclusions. The output should not be treated as final research evidence.
+The analysis command refuses to overwrite an existing output directory. A successful run saves exploratory metrics and a run configuration manifest. It does not implement artifact rejection or validate scientific conclusions. The output should not be treated as final research evidence. Run the auxiliary and common-mode checks and generate local diagnostic plots with `python scripts/pilot_qc.py --data-root data/raw --subject 1010 --out results/new/pilot-1010-qc`.
 
 ## Layout
 
 - `src/eegstudy/` — proposed modular implementation and historical extraction
-- `tests/` — automated core and optional wavelet tests
+- `tests/` — automated core, source acquisition and wavelet tests
+- `scripts/` — SHA-256 verified selective download and exploratory pilot QC
 - `results/historical/` — normalized archived values, with source workbook, sheet and row
 - Original plots, scripts, manuscript and workbooks are preserved separately in the private local checkpoint; they are deliberately not committed.
 - `docs/` — audit and next steps
