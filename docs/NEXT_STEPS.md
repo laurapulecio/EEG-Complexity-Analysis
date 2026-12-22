@@ -16,9 +16,11 @@
 - [ ] Confirm channel-level quality rules and reference convention, validate residual artifact handling across conditions/subjects; do not adopt pilot AutoReject (all SED epochs rejected in two participants). Resolve a balanced, continuous-window strategy before cohort inference.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [x] Regenerate pilot PSD and wavelets on the two available guarded matched 20 s excerpts; verify corrected DWT frequency intervals and CWT scale mapping; document preprocessing and window sensitivity and qualitative historical comparison.
-- [ ] Independently validate spectral and temporal-feature parameters and longer windows; address Hurst/scaling fit ranges, synthetic/surrogate controls and short-window limitations. Regenerate full cohort figures only after the protocol is established.
+- [x] Implement and test explicit finite-scale R/S, DFA1, Higuchi and legacy comparison; generate synthetic recovery, filter and phase-surrogate controls and document matched 20 s pilot limitations.
+- [ ] Independently validate spectral and temporal-feature parameters and longer windows; establish scientifically defensible primary fit ranges for envelope scaling if longer data permit. Regenerate full cohort figures only after the protocol is established.
 - [ ] Run all ten subjects and create subject-level paired statistical comparisons (avoid pseudoreplication of channels); quantify uncertainty and multiplicity.
-- [ ] Resolve 44 manuscript versus workbook differences in old Hurst table.
+- [x] Catalog all 44 manuscript versus workbook differences in the old Hurst table with keyed provenance, keep sources separate.
+- [ ] Determine historical discrepancies by raw reproduction or documented source confirmation; no arbitrary replacement of old numbers.
 - [ ] Add clean figures, methods, limitations, citations, dependency lock and a runnable example.
 - [ ] Review the private archive for demographics, other personal content, third-party material and attribution; exclude unapproved files from public version.
 - [x] Create a private working repository named EEG-Complexity-Analysis.

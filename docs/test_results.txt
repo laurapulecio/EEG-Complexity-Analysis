@@ -18,6 +18,8 @@ test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
 test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
 test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
 test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
+test_duplicate_rejected (test_historical_reconciliation.ReconciliationTests.test_duplicate_rejected) ... ok
+test_keyed_comparison (test_historical_reconciliation.ReconciliationTests.test_keyed_comparison) ... ok
 test_balancing_uses_only_eligible (test_ica_qc.ICAQCTests.test_balancing_uses_only_eligible) ... ok
 test_component_rule_and_overflow (test_ica_qc.ICAQCTests.test_component_rule_and_overflow) ... ok
 test_scores_synthetic (test_ica_qc.ICAQCTests.test_scores_synthetic) ... ok
@@ -28,6 +30,12 @@ test_ties_and_insufficient_samples (test_ordinal.OrdinalTests.test_ties_and_insu
 test_contiguous_epochs_and_runs (test_reference.ReferenceTests.test_contiguous_epochs_and_runs) ... ok
 test_invalid_ref (test_reference.ReferenceTests.test_invalid_ref) ... ok
 test_referencing_mean_and_differentials (test_reference.ReferenceTests.test_referencing_mean_and_differentials) ... ok
+test_fgn_covariance_and_scaling (test_scaling.ScalingDiagnosticsTests.test_fgn_covariance_and_scaling) ... ok
+test_fir_envelope_and_edge (test_scaling.ScalingDiagnosticsTests.test_fir_envelope_and_edge) ... ok
+test_higuchi_normalization (test_scaling.ScalingDiagnosticsTests.test_higuchi_normalization) ... ok
+test_phase_preserves_fft (test_scaling.ScalingDiagnosticsTests.test_phase_preserves_fft) ... ok
+test_power_law_fit (test_scaling.ScalingDiagnosticsTests.test_power_law_fit) ... ok
+test_scaling_invariance_and_block_guard (test_scaling.ScalingDiagnosticsTests.test_scaling_invariance_and_block_guard) ... ok
 test_band_edges_and_gap (test_time_frequency.SpectralTests.test_band_edges_and_gap) ... ok
 test_exact_dwt_reconstruction (test_time_frequency.SpectralTests.test_exact_dwt_reconstruction) ... ok
 test_morlet_frequency_and_boundary (test_time_frequency.SpectralTests.test_morlet_frequency_and_boundary) ... ok
@@ -40,6 +48,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 40 tests in 0.478s
+Ran 48 tests in 0.498s
 
 OK (skipped=1)

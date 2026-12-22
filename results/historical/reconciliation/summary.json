@@ -1,0 +1,18 @@
+{
+  "compared": 600,
+  "tolerance": 0.0001,
+  "discrepancies": 44,
+  "within_tolerance": 556,
+  "discrepancies_by_subject": {
+    "1010": 8,
+    "1033": 2,
+    "1046": 5,
+    "1057": 20,
+    "1062": 1,
+    "1064": 3,
+    "1067": 4,
+    "1071": 1
+  },
+  "largest_absolute_difference": 0.0650829322678122,
+  "policy": "keep both sources; normalized workbook canonical for historical export only, not validated signal truth"
+}
