@@ -16,10 +16,10 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | Signal-processing and scaling code on synthetic signals | Tested |
 | BrainVision file discovery and basic byte-size checks | Tested on synthetic files |
 | Real EEG reanalysis | Three-participant method pilot executed; cohort and scientific validation pending |
-| DWT and Morlet CWT | Synthetic tests passed; pilot plots generated; interpretation pending |
+| Welch PSD and DWT/Morlet CWT | Corrected estimators tested and executed on two matched 20 s pilot subjects; preprocessing sensitivity documented |
 | Statistical inference and paper reconciliation | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md), and [matched spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md).
 
 ## Setup
 
@@ -64,7 +64,7 @@ eeg-study analyze --data-root data/raw --subjects 1010 --out results/new/pilot
 
 The analysis command refuses to overwrite an existing output directory. A successful run saves exploratory metrics and a run configuration manifest. It does not implement artifact rejection or validate scientific conclusions. The output should not be treated as final research evidence. Run the auxiliary and common-mode checks and generate local diagnostic plots with `python scripts/pilot_qc.py --data-root data/raw --subject 1010 --out results/new/pilot-1010-qc`.
 
-The full-scalp reference and residual artifact pilot is separate from the unchanged baseline. Install the optional AutoReject dependencies and follow [the three-participant validation instructions](docs/VALIDATION_PILOT.md). The candidate reference/ocular procedure was evaluated on three subjects, but pooled automatic epoch rejection removed all sedated epochs in two. The amplitude-standardized entropy sensitivity demonstrated strong dependence on amplitude scale. The [residual artifact review](docs/ARTIFACT_REVIEW.md) adds explicit exclusion/review-hold masks and a deterministic matched-contiguous-window selector; no three-condition 30 s interval passes the guarded pilot rule. The [ICA/ordinal pilot](docs/ICA_AND_ORDINAL_PILOT.md) compares held-out ocular ICA to revised regression under documented channel/epoch exclusions; two participants provide exploratory guarded 20 s OLS excerpts, one provides an ICA excerpt, and none provides a guarded 30 s excerpt. No final cohort protocol has been approved.
+The full-scalp reference and residual artifact pilot is separate from the unchanged baseline. Install the optional AutoReject dependencies and follow [the three-participant validation instructions](docs/VALIDATION_PILOT.md). The candidate reference/ocular procedure was evaluated on three subjects, but pooled automatic epoch rejection removed all sedated epochs in two. The amplitude-standardized entropy sensitivity demonstrated strong dependence on amplitude scale. The [residual artifact review](docs/ARTIFACT_REVIEW.md) adds explicit exclusion/review-hold masks and a deterministic matched-contiguous-window selector; no three-condition 30 s interval passes the guarded pilot rule. The [ICA/ordinal pilot](docs/ICA_AND_ORDINAL_PILOT.md) compares held-out ocular ICA to revised regression under documented channel/epoch exclusions; two participants provide exploratory guarded 20 s OLS excerpts, one provides an ICA excerpt, and none provides a guarded 30 s excerpt. The [spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md) regenerated Welch, db2 and Morlet summaries on those same windows, corrected the historical DWT and CWT frequency handling, and documented preprocessing and estimator sensitivity. No final cohort protocol has been approved.
 
 ## Layout
 
@@ -72,6 +72,7 @@ The full-scalp reference and residual artifact pilot is separate from the unchan
 - `tests/` — automated core, source acquisition and wavelet tests
 - `scripts/` — SHA-256 verified selective download, exploratory pilot QC, and explicitly separate ocular and reference/artifact sensitivity runs
 - `results/historical/` — normalized archived values, with source workbook, sheet and row
+- `results/pilot_spectral/`, `figures/pilot_spectral/` — explicitly exploratory participant-level aggregate spectral outputs (no waveform samples)
 - Original plots, scripts, manuscript and workbooks are preserved separately in the private local checkpoint; they are deliberately not committed.
 - `docs/` — audit and next steps
 

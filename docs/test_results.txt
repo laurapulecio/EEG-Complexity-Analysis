@@ -28,6 +28,10 @@ test_ties_and_insufficient_samples (test_ordinal.OrdinalTests.test_ties_and_insu
 test_contiguous_epochs_and_runs (test_reference.ReferenceTests.test_contiguous_epochs_and_runs) ... ok
 test_invalid_ref (test_reference.ReferenceTests.test_invalid_ref) ... ok
 test_referencing_mean_and_differentials (test_reference.ReferenceTests.test_referencing_mean_and_differentials) ... ok
+test_band_edges_and_gap (test_time_frequency.SpectralTests.test_band_edges_and_gap) ... ok
+test_exact_dwt_reconstruction (test_time_frequency.SpectralTests.test_exact_dwt_reconstruction) ... ok
+test_morlet_frequency_and_boundary (test_time_frequency.SpectralTests.test_morlet_frequency_and_boundary) ... ok
+test_welch_known_power_and_resolution (test_time_frequency.SpectralTests.test_welch_known_power_and_resolution) ... ok
 test_contiguous_qc_not_stitched (test_validation.ValidationTests.test_contiguous_qc_not_stitched) ... ok
 test_near_flat_and_large_signal (test_validation.ValidationTests.test_near_flat_and_large_signal) ... ok
 test_optional_emg_but_required_eog (test_validation.ValidationTests.test_optional_emg_but_required_eog) ... ok
@@ -36,6 +40,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 36 tests in 0.488s
+Ran 40 tests in 0.478s
 
 OK (skipped=1)

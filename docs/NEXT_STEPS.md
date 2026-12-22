@@ -15,7 +15,8 @@
 - [ ] Resolve guarded vs exploratory selection (no pilot subject retains a guarded matched 30 s; two retain 20 s with revised OLS); independently validate residual ocular correction, reference/exclusions and transient/filter boundary effects.
 - [ ] Confirm channel-level quality rules and reference convention, validate residual artifact handling across conditions/subjects; do not adopt pilot AutoReject (all SED epochs rejected in two participants). Resolve a balanced, continuous-window strategy before cohort inference.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
-- [ ] Regenerate wavelet plots and PSD; compare the corrected analysis to archived results without replacing the latter.
+- [x] Regenerate pilot PSD and wavelets on the two available guarded matched 20 s excerpts; verify corrected DWT frequency intervals and CWT scale mapping; document preprocessing and window sensitivity and qualitative historical comparison.
+- [ ] Independently validate spectral and temporal-feature parameters and longer windows; address Hurst/scaling fit ranges, synthetic/surrogate controls and short-window limitations. Regenerate full cohort figures only after the protocol is established.
 - [ ] Run all ten subjects and create subject-level paired statistical comparisons (avoid pseudoreplication of channels); quantify uncertainty and multiplicity.
 - [ ] Resolve 44 manuscript versus workbook differences in old Hurst table.
 - [ ] Add clean figures, methods, limitations, citations, dependency lock and a runnable example.
