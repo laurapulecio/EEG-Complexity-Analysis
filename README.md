@@ -19,7 +19,7 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | DWT and Morlet CWT | Synthetic tests passed; pilot plots generated; interpretation pending |
 | Statistical inference and paper reconciliation | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md) and [first real-data pilot](docs/PILOT_1010.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), and [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md).
 
 ## Setup
 
@@ -68,7 +68,7 @@ The analysis command refuses to overwrite an existing output directory. A succes
 
 - `src/eegstudy/` — proposed modular implementation and historical extraction
 - `tests/` — automated core, source acquisition and wavelet tests
-- `scripts/` — SHA-256 verified selective download and exploratory pilot QC
+- `scripts/` — SHA-256 verified selective download, exploratory pilot QC, and an explicitly separate ocular-regression sensitivity run
 - `results/historical/` — normalized archived values, with source workbook, sheet and row
 - Original plots, scripts, manuscript and workbooks are preserved separately in the private local checkpoint; they are deliberately not committed.
 - `docs/` — audit and next steps

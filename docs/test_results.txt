@@ -2,6 +2,9 @@ test_corrupt_download_never_materializes (test_acquire.AcquisitionTests.test_cor
 test_corrupt_existing_file_not_overwritten (test_acquire.AcquisitionTests.test_corrupt_existing_file_not_overwritten) ... ok
 test_manifest_covers_cohort (test_acquire.AcquisitionTests.test_manifest_covers_cohort) ... ok
 test_valid_download_and_reuse (test_acquire.AcquisitionTests.test_valid_download_and_reuse) ... ok
+test_nonfinite_or_unaligned_input (test_artifacts.EOGRegressionTests.test_nonfinite_or_unaligned_input) ... ok
+test_recover_independent_signal_and_preserve_mean (test_artifacts.EOGRegressionTests.test_recover_independent_signal_and_preserve_mean) ... ok
+test_reject_constant_and_collinear_predictors (test_artifacts.EOGRegressionTests.test_reject_constant_and_collinear_predictors) ... ok
 test_entropy_known_distribution (test_core.CoreTests.test_entropy_known_distribution) ... ok
 test_historical_csv_rebuild (test_core.CoreTests.test_historical_csv_rebuild) ... skipped 'Private original workbooks not included'
 test_historical_csv_schema_and_completeness (test_core.CoreTests.test_historical_csv_schema_and_completeness) ... ok
@@ -15,6 +18,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 0.602s
+Ran 18 tests in 0.782s
 
 OK (skipped=1)

@@ -7,7 +7,8 @@
 - [ ] Acquire all 30 recordings (only the pilot is downloaded so far); complete citation review.
 - [x] Install MNE and PyWavelets; run available core and wavelet tests (private workbook test skipped in repository copy).
 - [x] Pilot: acquire and verify all three recordings for subject 1010; execute the draft pipeline and generate diagnostic figures.
-- [ ] Resolve substantial awake EEG–VEOG correlation/common-mode contamination; inspect montage, raw traces, reference, event/auxiliary metadata and artifacts before full cohort analysis.
+- [x] Confirm source-paper ocular-regression method and run the separate subject-1010 EOG sensitivity check.
+- [ ] Resolve substantial awake EEG–VEOG correlation/common-mode contamination; compare full montage and reference, inspect raw traces and implement a justified artifact/epoch strategy before full cohort analysis.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [ ] Regenerate wavelet plots and PSD; compare the corrected analysis to archived results without replacing the latter.
 - [ ] Run all ten subjects and create subject-level paired statistical comparisons (avoid pseudoreplication of channels); quantify uncertainty and multiplicity.
