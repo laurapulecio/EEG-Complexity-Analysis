@@ -10,12 +10,11 @@ import numpy as np
 import mne
 from eegstudy.config import CHANNELS, CONDITIONS
 from eegstudy.io import find_recording, validate_triplet
-from eegstudy.reference import recorded_average_reference, contiguous_epochs, longest_clean_run
+from eegstudy.reference import recorded_average_reference, contiguous_epochs, longest_clean_run, auxiliary_types
 from eegstudy.artifacts import fit_eog_regression
 from eegstudy.pipeline import analyze_segments
 from eegstudy.metrics import pooled_histogram_edges, shannon_entropy
 
-AUX={"VEOG":"eog","HEOG":"eog","EMG":"emg"}
 EOG=("VEOG","HEOG")
 FS=250.
 N=15000
@@ -26,12 +25,11 @@ def write_csv(path,rows):
         w=csv.DictWriter(f,fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)
 
-def full_segment(header):
+def full_segment(header, *, return_aux=False):
     validate_triplet(header)
     raw=mne.io.read_raw_brainvision(str(header),preload=False,verbose="ERROR")
-    if not set(AUX)<=set(raw.ch_names):
-        raise ValueError("Missing expected auxiliary channels")
-    raw.set_channel_types(AUX,verbose="ERROR")
+    aux=auxiliary_types(raw.ch_names)
+    raw.set_channel_types(aux,verbose="ERROR")
     eeg=[c for c,t in zip(raw.ch_names,raw.get_channel_types()) if t=="eeg"]
     if not set(CHANNELS)<=set(eeg):
         raise ValueError("Missing target channels")
@@ -43,7 +41,8 @@ def full_segment(header):
     start=(raw.n_times-N)//2
     data=raw.get_data(start=start,stop=start+N)
     if not np.isfinite(data).all(): raise ValueError("Nonfinite recording")
-    return eeg,data[:len(eeg)],data[len(eeg):],start/FS
+    result=(eeg,data[:len(eeg)],data[len(eeg):],start/FS)
+    return (*result,aux) if return_aux else result
 
 def diagnostic_rows(c,variant,x,eog):
     r=np.corrcoef(np.vstack([x,eog]))
@@ -79,9 +78,10 @@ def plot_trace_check(out, signals):
 def run(root,subject,out,run_autoreject=False):
     out=Path(out)
     if out.exists(): raise ValueError("Use fresh output path")
-    raw_data={}; channel_qc=[]; starts={}; common=None
+    raw_data={}; channel_qc=[]; starts={}; common=None; aux_by_condition={}
     for c in CONDITIONS:
-        names,x,eog,start=full_segment(find_recording(root,subject,c))
+        names,x,eog,start,aux=full_segment(find_recording(root,subject,c),return_aux=True)
+        aux_by_condition[c]=aux
         if common is not None and names!=common: raise ValueError("Channel montage differs across conditions")
         common=names
         raw_data[c]=(x,eog)
@@ -141,7 +141,7 @@ def run(root,subject,out,run_autoreject=False):
     write_csv(out/"reference_diagnostics.csv",qc)
     write_csv(out/"epoch_threshold_grid.csv",threshold)
     (out/"run.json").write_text(json.dumps(dict(subject=subject,reference="original unknown; compare recorded EEG scalp mean excluding auxiliary channels, and implicit zero variant",
-       scalp_channels=common,auxiliary=AUX,reference_flat_excluded=excluded,rms_review_flags=advisory,
+       scalp_channels=common,auxiliary=aux_by_condition,reference_flat_excluded=excluded,rms_review_flags=advisory,
        sampling_hz=FS,filter_hz=[.1,30],segment_starts_s=starts,epoch_s=5,
        p2p_thresholds_uv=THRESHOLDS,status="sensitivity only, thresholds not rejection decisions"),indent=2))
     # Cache preprocessed segment for repeatable AutoReject review; local only.

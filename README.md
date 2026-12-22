@@ -15,11 +15,11 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | Historical Excel to tidy CSV (900 observations) | Verified and tested |
 | Signal-processing and scaling code on synthetic signals | Tested |
 | BrainVision file discovery and basic byte-size checks | Tested on synthetic files |
-| Real EEG reanalysis | Pilot subject 1010 executed; cohort and scientific validation pending |
+| Real EEG reanalysis | Three-participant method pilot executed; cohort and scientific validation pending |
 | DWT and Morlet CWT | Synthetic tests passed; pilot plots generated; interpretation pending |
 | Statistical inference and paper reconciliation | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), and [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), and [three-participant validation pilot](docs/VALIDATION_PILOT.md).
 
 ## Setup
 
@@ -64,7 +64,7 @@ eeg-study analyze --data-root data/raw --subjects 1010 --out results/new/pilot
 
 The analysis command refuses to overwrite an existing output directory. A successful run saves exploratory metrics and a run configuration manifest. It does not implement artifact rejection or validate scientific conclusions. The output should not be treated as final research evidence. Run the auxiliary and common-mode checks and generate local diagnostic plots with `python scripts/pilot_qc.py --data-root data/raw --subject 1010 --out results/new/pilot-1010-qc`.
 
-The full-scalp reference and residual artifact pilot is separate from the unchanged baseline. Install the optional AutoReject dependencies and follow [the pilot instructions](docs/REFERENCE_REVIEW_1010.md). The reference sensitivity produced a plausible candidate, but the automatic epoch rule rejected all sedated epochs and is unsuitable for direct condition comparisons in this pilot.
+The full-scalp reference and residual artifact pilot is separate from the unchanged baseline. Install the optional AutoReject dependencies and follow [the three-participant validation instructions](docs/VALIDATION_PILOT.md). The candidate reference/ocular procedure was evaluated on three subjects, but pooled automatic epoch rejection removed all sedated epochs in two. The amplitude-standardized entropy sensitivity demonstrated strong dependence on amplitude scale. No final cohort protocol has been approved.
 
 ## Layout
 

@@ -32,3 +32,11 @@ def longest_clean_run(mask):
         n=n+1 if accepted else 0
         best=max(best,n)
     return best
+
+def auxiliary_types(channel_names):
+    """Require both ocular regressors, classify muscle channel only if recorded."""
+    names=set(channel_names)
+    missing={"VEOG","HEOG"}-names
+    if missing:
+        raise ValueError(f"Missing required ocular channel(s): {sorted(missing)}")
+    return {ch:t for ch,t in {"VEOG":"eog","HEOG":"eog","EMG":"emg"}.items() if ch in names}

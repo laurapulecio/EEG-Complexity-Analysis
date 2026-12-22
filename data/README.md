@@ -13,7 +13,7 @@ python scripts/acquire_data.py --subjects 1010
 python scripts/acquire_data.py --subjects 1010 --verify-only
 ```
 
-The pilot requires 858 MB (decimal). The full selected cohort requires approximately 8.513 GB. Only when ready, use `python scripts/acquire_data.py --all`. Existing correct files are reused; mismatched files are not overwritten. The downloader writes temporary files and promotes them only after both the byte count and SHA-256 match.
+The original single-subject pilot requires 858 MB (decimal); the expanded validation pilot (1010, 1033, 1046) totals approximately 2.57 GB. The full selected cohort requires approximately 8.513 GB. To reproduce the expanded pilot, pass `--subjects 1010 1033 1046`. Only when ready, use `python scripts/acquire_data.py --all`. Existing correct files are reused; mismatched files are not overwritten. The downloader writes temporary files and promotes them only after both the byte count and SHA-256 match.
 
 The public S3 export may change over time, so it is **not** by itself a version pin. Every file is checked against `source_manifest.csv`, derived from the SHA256E git-annex keys at the original [1.0.0 tag](https://github.com/OpenNeuroDatasets/ds005620/tree/1.0.0). The manifest covers 90 files (30 recordings × .eeg/.vhdr/.vmrk); it records no direct personal identifiers. If a public S3 file does not match, obtain the file through the exact OpenNeuro snapshot and rerun verification.
 

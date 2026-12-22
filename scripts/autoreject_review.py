@@ -16,7 +16,7 @@ def review(cache,out):
     with np.load(cache,allow_pickle=False) as data:
         names=list(map(str,data["channels"]))
         meta=json.loads((cache.parent/"run.json").read_text())
-        flat=set(meta["reference_flat_excluded"])
+        flat=set(meta.get("reference_excluded",meta.get("reference_flat_excluded",[])))
         names=[c for c in names if c not in flat]
         indices=[list(map(str,data["channels"])).index(c) for c in names]
         # Use the recorded-scalp average plus EOG variant only as a pilot candidate.

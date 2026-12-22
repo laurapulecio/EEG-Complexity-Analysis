@@ -17,10 +17,14 @@ test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
 test_contiguous_epochs_and_runs (test_reference.ReferenceTests.test_contiguous_epochs_and_runs) ... ok
 test_invalid_ref (test_reference.ReferenceTests.test_invalid_ref) ... ok
 test_referencing_mean_and_differentials (test_reference.ReferenceTests.test_referencing_mean_and_differentials) ... ok
+test_contiguous_qc_not_stitched (test_validation.ValidationTests.test_contiguous_qc_not_stitched) ... ok
+test_near_flat_and_large_signal (test_validation.ValidationTests.test_near_flat_and_large_signal) ... ok
+test_optional_emg_but_required_eog (test_validation.ValidationTests.test_optional_emg_but_required_eog) ... ok
+test_relative_rule_does_not_exclude_all_low_signals (test_validation.ValidationTests.test_relative_rule_does_not_exclude_all_low_signals) ... ok
 test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequency_label_and_length) ... ok
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 21 tests in 0.858s
+Ran 25 tests in 0.699s
 
 OK (skipped=1)
