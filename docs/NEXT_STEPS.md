@@ -21,6 +21,7 @@
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
 - [x] Regenerate pilot PSD and wavelets on the two available guarded matched 20 s excerpts; verify corrected DWT frequency intervals and CWT scale mapping; document preprocessing and window sensitivity and qualitative historical comparison.
 - [x] Implement and test explicit finite-scale R/S, DFA1, Higuchi and legacy comparison; generate synthetic recovery, filter and phase-surrogate controls and document matched 20 s pilot limitations.
+- [x] Reconstruct equal accepted-epoch selection and recalculate PSD/band power in six provisional participants (five stricter), with paired participant-level summaries and window/budget sensitivity.
 - [ ] Independently validate spectral and temporal-feature parameters and longer windows; establish scientifically defensible primary fit ranges for envelope scaling if longer data permit. Regenerate full cohort figures only after the protocol is established.
 - [ ] Run scientific features using an independently justified cohort protocol only where admissible; subject-level paired statistical comparisons if sufficient independent participants remain (avoid pseudoreplication); quantify uncertainty and multiplicity.
 - [x] Catalog all 44 manuscript versus workbook differences in the old Hurst table with keyed provenance, keep sources separate.

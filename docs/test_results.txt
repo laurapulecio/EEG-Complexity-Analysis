@@ -33,6 +33,11 @@ test_large_step_and_coincident_auxiliary (test_electrode_evidence.ElectrodeEvide
 test_nearest_never_uses_excluded_channel (test_electrode_evidence.ElectrodeEvidenceTests.test_nearest_never_uses_excluded_channel) ... ok
 test_recurrence_requires_same_epoch (test_electrode_evidence.ElectrodeEvidenceTests.test_recurrence_requires_same_epoch) ... ok
 test_step_relative_size_and_absolute_threshold (test_electrode_evidence.ElectrodeEvidenceTests.test_step_relative_size_and_absolute_threshold) ... ok
+test_invalid_overlaps_or_short_epochs (test_epochwise_spectral.EpochwiseSpectralTests.test_invalid_overlaps_or_short_epochs) ... ok
+test_mean_linear_power_and_units (test_epochwise_spectral.EpochwiseSpectralTests.test_mean_linear_power_and_units) ... ok
+test_offsets_and_gaps_do_not_create_spectral_power (test_epochwise_spectral.EpochwiseSpectralTests.test_offsets_and_gaps_do_not_create_spectral_power) ... ok
+test_relative_is_ratio_of_mean_powers (test_epochwise_spectral.EpochwiseSpectralTests.test_relative_is_ratio_of_mean_powers) ... ok
+test_shorter_windows_and_gap (test_epochwise_spectral.EpochwiseSpectralTests.test_shorter_windows_and_gap) ... ok
 test_duplicate_rejected (test_historical_reconciliation.ReconciliationTests.test_duplicate_rejected) ... ok
 test_keyed_comparison (test_historical_reconciliation.ReconciliationTests.test_keyed_comparison) ... ok
 test_balancing_uses_only_eligible (test_ica_qc.ICAQCTests.test_balancing_uses_only_eligible) ... ok
@@ -63,6 +68,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 63 tests in 1.490s
+Ran 68 tests in 1.494s
 
 OK (skipped=1)

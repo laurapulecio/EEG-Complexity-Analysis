@@ -52,6 +52,8 @@ Reconstructed the strict 30 s candidate from the original files and center train
 
 For transparency, project these four holds onto the 1071 alternate-reference masks only, without changing other cases or primary masks. Hold (rather than definitive reject) means exclude that epoch from candidate selection; no additional neighbor padding is applied to uncertain visual holds. The deterministic [visual-hold overlay](../results/awake_context/visual_hold_sensitivity.csv) still permits a strict 20 s candidate, but **no strict 30 s candidate**. The automatically selected strict 30 s interval must not be treated as accepted; broader non-strict 30 s feasibility remains provisional. Reselected intervals have not undergone complete waveform review. Epoch-budget counts above are automated feasibility prior to the visual overlay, not approved samples. The other subjects' expanded intervals likewise remain subject to visual and expert QC.
 
+**Follow-up:** [epoch-wise PSD reanalysis](EPOCHWISE_PSD_REANALYSIS.md) calculates the spectra for the frozen previous-reference feasible cohort, without merging the separate 1071 sensitivity.
+
 ### Reproduce
 
 Use the pinned data acquisition script and baseline aggregates already in the repository. The 23 December reference environment is recorded in [requirements-reference.txt](../requirements-reference.txt), with exact package versions (including transitives) for Linux x86_64 and Python 3.12.16; package hashes and cross-platform installation are not certified.
