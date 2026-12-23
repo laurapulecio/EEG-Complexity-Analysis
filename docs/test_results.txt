@@ -43,6 +43,10 @@ test_mean_linear_power_and_units (test_epochwise_spectral.EpochwiseSpectralTests
 test_offsets_and_gaps_do_not_create_spectral_power (test_epochwise_spectral.EpochwiseSpectralTests.test_offsets_and_gaps_do_not_create_spectral_power) ... ok
 test_relative_is_ratio_of_mean_powers (test_epochwise_spectral.EpochwiseSpectralTests.test_relative_is_ratio_of_mean_powers) ... ok
 test_shorter_windows_and_gap (test_epochwise_spectral.EpochwiseSpectralTests.test_shorter_windows_and_gap) ... ok
+test_cwt_support_and_tone (test_epochwise_wavelets.EpochwiseWaveletTests.test_cwt_support_and_tone) ... ok
+test_cycles_require_two_interior_cycles (test_epochwise_wavelets.EpochwiseWaveletTests.test_cycles_require_two_interior_cycles) ... ok
+test_dwt_reconstruction_bounds_and_core (test_epochwise_wavelets.EpochwiseWaveletTests.test_dwt_reconstruction_bounds_and_core) ... ok
+test_fail_on_short_epoch (test_epochwise_wavelets.EpochwiseWaveletTests.test_fail_on_short_epoch) ... ok
 test_duplicate_rejected (test_historical_reconciliation.ReconciliationTests.test_duplicate_rejected) ... ok
 test_keyed_comparison (test_historical_reconciliation.ReconciliationTests.test_keyed_comparison) ... ok
 test_balancing_uses_only_eligible (test_ica_qc.ICAQCTests.test_balancing_uses_only_eligible) ... ok
@@ -73,6 +77,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 73 tests in 1.275s
+Ran 77 tests in 1.114s
 
 OK (skipped=1)

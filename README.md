@@ -1,6 +1,6 @@
 # EEG Complexity Across Wakefulness and Propofol Sedation
 
-**Private working draft, v0.1.0 — not yet a validated, publishable repository.**
+**Private exploratory portfolio checkpoint, v0.1.0 — reproducible descriptive reanalysis; not a validated scientific study. Public release pending owner review.**
 
 An EEG signal-processing and nonlinear time-series analysis project examining ten participants in three conditions: eyes open (EO), eyes closed (EC), and propofol sedation (SED; acquisition sed2). Five channels (C3, C4, P3, P4, Fz) are selected. The original work investigated spectral content, wavelets, Shannon entropy and Hurst-like scaling.
 
@@ -23,9 +23,10 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | Extended awake-recording QC | Five-minute awake recordings screened on the original grid with frozen center-trained OLS; see feasibility tables |
 | Epoch-wise PSD reanalysis | Actual source signals; six participants (five stricter), equal four accepted 5 s epochs per state; absolute/relative power, paired descriptive changes and plots, no inference |
 | Epoch-wise Shannon reanalysis | Frozen PSD-matched six / stricter five; common histogram bins, amplitude-standardized sensitivity and matched historical comparison; no temporal inference |
+| Epoch-wise DWT and CWT | Six / stricter five participants, independently transformed PSD-matched epochs, db2 reconstruction and Morlet support checks, paired descriptive summaries and aggregate figures |
 | Statistical inference | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md), and [matched spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md), and [finite-scale and historical Hurst diagnostics](docs/SCALING_PILOT.md), and [cohort QC checkpoint](docs/COHORT_QC_CHECKPOINT.md), and [electrode evidence and refit sensitivity](docs/ELECTRODE_EVIDENCE_REVIEW.md), and [extended awake-context QC](docs/AWAKE_CONTEXT_REVIEW.md), and [epoch-wise PSD reanalysis](docs/EPOCHWISE_PSD_REANALYSIS.md), and [epoch-wise Shannon reanalysis](docs/EPOCHWISE_SHANNON_REANALYSIS.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md), and [matched spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md), and [finite-scale and historical Hurst diagnostics](docs/SCALING_PILOT.md), and [cohort QC checkpoint](docs/COHORT_QC_CHECKPOINT.md), and [electrode evidence and refit sensitivity](docs/ELECTRODE_EVIDENCE_REVIEW.md), and [extended awake-context QC](docs/AWAKE_CONTEXT_REVIEW.md), and [epoch-wise PSD reanalysis](docs/EPOCHWISE_PSD_REANALYSIS.md), and [epoch-wise Shannon reanalysis](docs/EPOCHWISE_SHANNON_REANALYSIS.md), and [epoch-wise wavelet reanalysis](docs/EPOCHWISE_WAVELET_REANALYSIS.md).
 
 ## Setup
 
@@ -88,9 +89,10 @@ The full-scalp reference and residual artifact pilot is separate from the unchan
 - `results/pilot_spectral/`, `figures/pilot_spectral/` — explicitly exploratory participant-level aggregate spectral outputs (no waveform samples)
 - `results/pilot_scaling/`, `figures/pilot_scaling/` — finite-scale exploratory summaries; `results/historical/reconciliation/` — numeric discrepancy ledger
 - `results/cohort_qc/` — source verification, participant availability and aggregate quality-only summaries
+- `results/epochwise_wavelets/` — PSD-matched db2/Morlet descriptive tables, operational support and group figures
 - Original plots, scripts, manuscript and workbooks are preserved separately in the private local checkpoint; they are deliberately not committed.
 - `docs/` — audit and next steps
 
 ## Provenance and publication
 
-The original scripts and manuscript are archived separately, unchanged for reference, and are not executable project modules. The spreadsheets include ancillary material and are excluded from version control. The historical CSVs contain only study IDs, channels, conditions, aggregate feature values and source-row provenance; confirm derived-data sharing terms before changing repository visibility. No software license has been chosen. Do not upload the private archive, raw EEG or draft results blindly. Attribution, authorship, licensing and scientific interpretation must be reviewed before release.
+The original scripts and manuscript are archived separately, unchanged for reference, and are not executable project modules. The spreadsheets include ancillary material and are excluded from version control. The historical CSVs contain only study IDs, channels, conditions, aggregate feature values and source-row provenance; confirm derived-data sharing terms before changing repository visibility. No software license has been chosen. Do not upload the private archive, raw EEG or draft results blindly. Attribution, authorship, licensing and scientific interpretation must be reviewed before release. See the [public release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md).

@@ -14,3 +14,7 @@ results/new/
 archive/
 figures/historical/
 *.xlsx
+*.vhdr
+*.vmrk
+*.npz
+*.npy

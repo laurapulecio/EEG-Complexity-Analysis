@@ -19,7 +19,7 @@ from recalculate_epochwise_psd import LABEL, POLICIES, read, validate_selection
 BINS=(50,100,200)
 
 
-def run_subject(a,sub,b,c,m,bq,bi,rq,ri,annotations,previous_qc,psd_audit,psd_bands):
+def reconstruct_frozen_groups(a,sub,b,c,m,bq,bi,rq,ri,annotations,previous_qc,psd_audit,psd_bands):
     out=a.out/f"sub-{sub}";out.mkdir(parents=True,exist_ok=False)
     source=pd.DataFrame(verify_subject(a.data_root,a.manifest,sub))
     if not source.verified.all() or len(source)!=9:raise ValueError("Source hash/recording mismatch")
@@ -86,6 +86,11 @@ def run_subject(a,sub,b,c,m,bq,bi,rq,ri,annotations,previous_qc,psd_audit,psd_ba
     a_table.to_csv(out/"selection_audit.csv",index=False)
     pd.DataFrame(psd_checks).to_csv(out/"psd_signal_parity.csv",index=False)
 
+    return out,groups
+
+
+def run_subject(a,sub,b,c,m,bq,bi,rq,ri,annotations,previous_qc,psd_audit,psd_bands):
+    out,groups=reconstruct_frozen_groups(a,sub,b,c,m,bq,bi,rq,ri,annotations,previous_qc,psd_audit,psd_bands)
     entropy=[];edge_rows=[];epoch_rows=[]
     for k,ch in enumerate(CHANNELS):
         raw={key:v[0][:,k,:] for key,v in groups.items()}
