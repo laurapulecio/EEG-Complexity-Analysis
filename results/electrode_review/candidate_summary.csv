@@ -1,0 +1,8 @@
+subject,prior_reference_excluded,extra_sensitivity_excluded,target_review_holds,refit_status,both_folds_testable,heldout_rows,baseline_20s_common,baseline_20s_independent,refit_20s_common,refit_20s_independent
+1055,T7;TP10;TP9,P8,,"complete: sensitivity only, no scientific features",True,6.0,unavailable,unavailable,False,False
+1057,,,,not_run: no recurrent corroborated new candidates,,,unavailable,unavailable,not_run,not_run
+1060,,,,not_run: no recurrent corroborated new candidates,,,unavailable,available,not_run,not_run
+1062,,C1;CP4;P8;TP9,,"complete: sensitivity only, no scientific features",True,6.0,unavailable,unavailable,False,False
+1064,TP10,F1,,blocked: insufficient balanced eligible epochs,False,0.0,not_run,not_run,not_run,not_run
+1067,C1;CP2;FC2;TP10;TP8,,,not_run: no recurrent corroborated new candidates,,,unavailable,unavailable,not_run,not_run
+1071,CP1;P5;P7;Pz;TP9,T7;TP7,,"complete: sensitivity only, no scientific features",True,6.0,unavailable,unavailable,False,False

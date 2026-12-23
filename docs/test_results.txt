@@ -22,6 +22,11 @@ test_scaling_white_noise (test_core.CoreTests.test_scaling_white_noise) ... ok
 test_shared_bins_and_no_clipping (test_core.CoreTests.test_shared_bins_and_no_clipping) ... ok
 test_synthetic_pipeline (test_core.CoreTests.test_synthetic_pipeline) ... ok
 test_validate_triplet (test_core.CoreTests.test_validate_triplet) ... ok
+test_large_independent_amplitude_vs_shared (test_electrode_evidence.ElectrodeEvidenceTests.test_large_independent_amplitude_vs_shared) ... ok
+test_large_step_and_coincident_auxiliary (test_electrode_evidence.ElectrodeEvidenceTests.test_large_step_and_coincident_auxiliary) ... ok
+test_nearest_never_uses_excluded_channel (test_electrode_evidence.ElectrodeEvidenceTests.test_nearest_never_uses_excluded_channel) ... ok
+test_recurrence_requires_same_epoch (test_electrode_evidence.ElectrodeEvidenceTests.test_recurrence_requires_same_epoch) ... ok
+test_step_relative_size_and_absolute_threshold (test_electrode_evidence.ElectrodeEvidenceTests.test_step_relative_size_and_absolute_threshold) ... ok
 test_duplicate_rejected (test_historical_reconciliation.ReconciliationTests.test_duplicate_rejected) ... ok
 test_keyed_comparison (test_historical_reconciliation.ReconciliationTests.test_keyed_comparison) ... ok
 test_balancing_uses_only_eligible (test_ica_qc.ICAQCTests.test_balancing_uses_only_eligible) ... ok
@@ -52,6 +57,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 52 tests in 1.041s
+Ran 57 tests in 1.120s
 
 OK (skipped=1)

@@ -1,0 +1,93 @@
+subject,condition,channel,prior_excluded,target,native_technical_epochs,native_min_ptp_uv,native_max_ptp_uv,max_raw_step_uv,jump_advisory_epochs,isolated_jump_epochs,pre_local_epochs,post_local_epochs,triple_local_epochs,proposed_sensitivity,target_review_hold,evidence
+1055,EC,T7,True,False,0.0,923.5,1756.0,61.49999999999992,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,EC,TP10,True,False,0.0,694.4999999999998,758.0003906250003,49.0003906249998,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,EC,TP9,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,EO,T7,True,False,0.0,981.5,1452.4999999999998,62.49999999999999,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,EO,TP10,True,False,0.0,1238.0,1527.4999999999998,87.99999999999997,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,EO,TP9,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,SED,P8,False,False,0.0,2005.5,4179.0,87.00000000000006,0.0,0.0,10.0,11.0,6.0,True,False,recurrent localized amplitude and/or isolated jumps
+1055,SED,T7,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,SED,TP10,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1055,SED,TP9,True,False,0.0,3806.000000000001,7520.999609375001,171.0001953124998,12.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1060,EO,AF4,False,False,0.0,148.50000000000009,502.9999999999999,10.99999999999994,0.0,0.0,0.0,1.0,0.0,False,False,advisory; not recurrently corroborated
+1060,SED,CP3,False,False,0.0,200.0,366.0,101.499951171875,1.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1060,SED,CPz,False,False,0.0,220.0,732.9999999999999,377.0,1.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1060,SED,P2,False,False,0.0,252.9999999999997,1481.0000000000005,640.0,1.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1060,SED,PO4,False,False,0.0,204.9999999999999,369.49990234375,123.49999999999991,1.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1062,EC,C1,False,False,0.0,2915.4999999999995,3152.0000000000005,106.00000000000018,10.0,10.0,0.0,0.0,0.0,True,False,recurrent localized amplitude and/or isolated jumps
+1062,SED,AFz,False,False,0.0,111.5007812499992,531.0000000000002,66.50000000000058,0.0,0.0,1.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,C5,False,False,0.0,112.49999999999976,821.0000000000006,63.49999999999932,0.0,0.0,1.0,4.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,CP4,False,False,0.0,1783.5000000000005,5131.499999999999,186.0000000000004,4.0,4.0,4.0,6.0,0.0,True,False,recurrent localized amplitude and/or isolated jumps
+1062,SED,CP5,False,False,0.0,184.0000000000001,611.5000000000001,42.5,0.0,0.0,1.0,1.0,1.0,False,False,advisory; not recurrently corroborated
+1062,SED,CPz,False,False,0.0,100.99999999999952,687.4999999999998,38.00039062500007,0.0,0.0,1.0,3.0,1.0,False,False,advisory; not recurrently corroborated
+1062,SED,Fpz,False,False,0.0,64.99960937500059,751.5000000000005,32.50000000000041,0.0,0.0,0.0,2.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,O1,False,False,0.0,123.49999999999991,4126.5,61.99999999999999,0.0,0.0,0.0,1.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,O2,False,False,0.0,145.50039062500002,1532.0003906249997,98.5000000000005,0.0,0.0,1.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,P6,False,False,0.0,133.00019531249998,691.4999999999999,76.00000000000011,0.0,0.0,0.0,1.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,P8,False,False,0.0,317.49999999999983,5846.5001953125,1100.9999999999998,3.0,3.0,7.0,7.0,4.0,True,False,recurrent localized amplitude and/or isolated jumps
+1062,SED,PO3,False,False,0.0,181.0000000000006,1863.5,48.49999999999993,0.0,0.0,1.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,PO8,False,False,0.0,187.00039062499988,3035.5003906250004,342.0000000000003,1.0,1.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1062,SED,POz,False,False,0.0,148.4999023437499,1166.0,86.00009765624998,0.0,0.0,2.0,3.0,1.0,False,False,advisory; not recurrently corroborated
+1062,SED,TP9,False,False,0.0,170.50000000000009,795.5000000000002,38.00019531249996,0.0,0.0,3.0,5.0,3.0,True,False,recurrent localized amplitude and/or isolated jumps
+1064,EC,F1,False,False,0.0,669.5,768.9999999999998,138.50000000000017,12.0,12.0,0.0,0.0,0.0,True,False,recurrent localized amplitude and/or isolated jumps
+1064,EC,TP10,True,False,0.0,641.9999999999993,817.0,90.00039062500004,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1064,EO,TP10,True,False,0.0,267.49999999999994,408.5,40.49999999999974,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1064,SED,CP3,False,False,0.0,1180.5,1259.0,275.50000000000006,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,FC1,False,False,0.0,729.9999755859374,823.0,147.00001220703126,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,FCz,False,False,0.0,733.5,837.5,169.50002441406247,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,Fz,False,True,0.0,862.9999999999999,1036.5,179.99999999999997,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,O2,False,False,0.0,4354.5,5009.5,852.4999023437501,12.0,0.0,4.0,5.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,Oz,False,False,0.0,1375.0,1528.5,303.49999999999994,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,P2,False,False,0.0,646.0,762.0,130.99999999999994,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,P4,False,True,0.0,946.5,1081.499951171875,198.0,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,P7,False,False,0.0,6625.0,6953.5,1027.0000000000002,12.0,0.0,2.0,1.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,PO3,False,False,0.0,2674.499902343749,3930.000000000001,588.0003906249998,12.0,0.0,4.0,3.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,PO7,False,False,0.0,2130.4999999999995,2238.0000976562496,442.00009765624986,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,PO8,False,False,0.0,3133.0000976562496,3260.5,594.50009765625,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,POz,False,False,0.0,1645.0,1946.0,338.99999999999994,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1064,SED,TP10,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1064,SED,TP9,False,False,0.0,808.5,915.0,166.49999999999997,12.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1067,EC,C1,True,False,0.0,2.5000061035156214,3.500000000000004,2.000006103515623,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EC,CP2,True,False,0.0,102.0,217.0,15.500097656249944,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EC,FC2,True,False,0.0,92.00002441406248,196.99997558593745,12.500000000000032,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EC,TP10,True,False,0.0,2.500000381469726,3.5,2.0000003814697265,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EC,TP8,True,False,0.0,104.0,203.0,29.5,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EO,C1,True,False,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EO,CP2,True,False,0.0,188.4998046875002,344.00019531250024,8.000000000000194,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EO,FC2,True,False,0.0,174.0000000000001,316.0000000000001,8.500000000000044,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EO,TP10,True,False,0.0,1046.500390625,1519.0003906249997,50.00039062499992,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,EO,TP8,True,False,0.0,175.50000000000009,334.49999999999994,14.000000000000014,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,SED,C1,True,False,0.0,182.9999999999996,333.50000000000006,4.999999999999797,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,SED,CP2,True,False,0.0,3.0,7.0,2.0000000000000013,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,SED,CP4,False,False,0.0,421.5,608.5,43.5,0.0,0.0,1.0,1.0,1.0,False,False,advisory; not recurrently corroborated
+1067,SED,FC2,True,False,0.0,2.500000000000003,3.5000000000000004,2.5,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,SED,TP10,True,False,0.0,3.0,9.000000095367431,2.5,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1067,SED,TP8,True,False,0.0,3.5,9.0,2.0000001907348635,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EC,CP1,True,False,0.0,67.00002441406252,112.0,6.500024414062509,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EC,P5,True,False,0.0,71.49999999999994,129.5,7.499975585937506,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EC,P7,True,False,0.0,78.49990234374995,132.5000976562501,7.000000000000062,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EC,Pz,True,False,0.0,78.50002441406247,123.99999999999996,6.500024414062509,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EC,TP9,True,False,0.0,168.9999999999999,227.5,12.000000000000076,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EO,CP1,True,False,0.0,84.00000000000009,286.4999999999999,8.000000000000194,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EO,P5,True,False,0.0,59.0,294.0,8.49999999999999,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EO,P7,True,False,0.0,64.00000000000004,314.5,7.499999999999965,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EO,Pz,True,False,0.0,59.49999999999999,287.5,7.499999999999965,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,EO,TP9,True,False,0.0,519.5,1596.0,20.50000000000012,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,SED,AFz,False,False,0.0,76.0,12373.99921875,5851.999999999999,1.0,0.0,1.0,1.0,1.0,False,False,advisory; not recurrently corroborated
+1071,SED,C4,False,True,0.0,122.5,302.99999999999994,24.5,0.0,0.0,1.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,C5,False,False,0.0,101.5,357.49999999999994,150.0,1.0,1.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,CP1,True,False,0.0,2.499999237060547,2.999999999999999,2.0000000000000004,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,SED,CPz,False,False,0.0,143.00009765624995,371.4999999999999,177.49999999999991,2.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,FT7,False,False,0.0,137.0,1037.9999999999998,200.4999938964844,3.0,0.0,1.0,1.0,1.0,False,False,advisory; not recurrently corroborated
+1071,SED,O1,False,False,0.0,148.50000000000003,570.4999999999999,220.0,2.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,P1,False,False,0.0,387.5,1065.0,299.0,2.0,0.0,2.0,2.0,2.0,False,False,advisory; not recurrently corroborated
+1071,SED,P5,True,False,0.0,2.5,5.0,2.0000000000000013,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,SED,P7,True,False,0.0,2.999999999999999,10.0,2.499999237060547,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,SED,PO3,False,False,0.0,160.5,482.5,214.0,2.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,PO7,False,False,0.0,142.5,644.4999999999999,243.00000000000009,2.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,POz,False,False,0.0,4.999999904632569,14.500000762939452,2.0000003814697265,0.0,0.0,1.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,Pz,True,False,0.0,2.9999984741210945,6.499999999999999,2.499998474121096,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance
+1071,SED,T7,False,False,0.0,372.0,5092.999999999999,349.5,3.0,1.0,4.0,7.0,3.0,True,False,recurrent localized amplitude and/or isolated jumps
+1071,SED,TP10,False,False,0.0,145.0,542.5,226.0,2.0,0.0,0.0,0.0,0.0,False,False,advisory; not recurrently corroborated
+1071,SED,TP7,False,False,0.0,625.5,2376.5001953125,353.4999999999999,2.0,0.0,12.0,10.0,10.0,True,False,recurrent localized amplitude and/or isolated jumps
+1071,SED,TP9,True,False,0.0,2.500001525878905,3.000000762939452,2.500001525878905,0.0,0.0,0.0,0.0,0.0,False,False,raw technical/low variance

@@ -1,0 +1,19 @@
+subject,scope,policy,duration_s,common_start_available,independent_available,common_start_s,EO_start_s,EC_start_s,SED_start_s,EO_longest_s,EC_longest_s,SED_longest_s
+1055,provisional sensitivity,recomputed_guard,60,False,False,,,,,40,5,10
+1055,provisional sensitivity,recomputed_guard,30,False,False,,,,,40,5,10
+1055,provisional sensitivity,recomputed_guard,20,False,False,,,,,40,5,10
+1055,provisional sensitivity,extra_5s_advisory_buffer,60,False,False,,,,,40,5,0
+1055,provisional sensitivity,extra_5s_advisory_buffer,30,False,False,,,,,40,5,0
+1055,provisional sensitivity,extra_5s_advisory_buffer,20,False,False,,,,,40,5,0
+1062,provisional sensitivity,recomputed_guard,60,False,False,,,,,60,15,0
+1062,provisional sensitivity,recomputed_guard,30,False,False,,,,,60,15,0
+1062,provisional sensitivity,recomputed_guard,20,False,False,,,,,60,15,0
+1062,provisional sensitivity,extra_5s_advisory_buffer,60,False,False,,,,,60,15,0
+1062,provisional sensitivity,extra_5s_advisory_buffer,30,False,False,,,,,60,15,0
+1062,provisional sensitivity,extra_5s_advisory_buffer,20,False,False,,,,,60,15,0
+1071,provisional sensitivity,recomputed_guard,60,False,False,,,,,60,10,40
+1071,provisional sensitivity,recomputed_guard,30,False,False,,,,,60,10,40
+1071,provisional sensitivity,recomputed_guard,20,False,False,,,,,60,10,40
+1071,provisional sensitivity,extra_5s_advisory_buffer,60,False,False,,,,,60,10,35
+1071,provisional sensitivity,extra_5s_advisory_buffer,30,False,False,,,,,60,10,35
+1071,provisional sensitivity,extra_5s_advisory_buffer,20,False,False,,,,,60,10,35

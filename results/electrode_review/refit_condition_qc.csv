@@ -1,0 +1,13 @@
+subject,condition,baseline_initial_150_pass,refit_initial_150_pass,baseline_guarded_epochs,refit_guarded_epochs,refit_base_ok_epochs,refit_technical_ok,refit_hf_advisory,refit_jump_advisory
+1055,EO,12,12,11.0,11.0,12,12,0,0
+1055,EC,12,12,4.0,4.0,12,12,0,0
+1055,SED,0,3,0.0,3.0,12,12,0,0
+1062,EO,12,12,8.0,12.0,12,12,0,0
+1062,EC,12,12,2.0,6.0,12,12,0,0
+1062,SED,0,0,0.0,0.0,10,12,1,1
+1064,EO,12,12,,,12,12,0,0
+1064,EC,12,12,,,12,12,0,0
+1064,SED,4,4,,,0,12,0,12
+1071,EO,12,12,12.0,12.0,12,12,0,0
+1071,EC,12,12,6.0,6.0,12,12,0,0
+1071,SED,0,9,0.0,9.0,9,12,2,3

@@ -36,6 +36,8 @@ A stricter diagnostic holding initial amplitude/HF/jump advisories and neighbori
 
 Next: review the repeated localized excursions and native jump patterns with actual raw and neighbor traces, decide reference exclusions based on quality evidence independent of feature outcomes, assess additional awake recording context under a predeclared duration/position rule, and decide whether sufficient matched data exist. Sed2 is only 60 s; longer scaling estimates may be infeasible. Do not loosen screens just to obtain N=10 or infer from channels as independent samples.
 
+**Follow-up (23 December):** see [electrode evidence and full reference refit](ELECTRODE_EVIDENCE_REVIEW.md). No additional matched 20 s subject resulted from this sensitivity; broader awake-recording context remains to be assessed.
+
 ## Reproduce
 
 After installing optional dependencies and generating the prior pilot checkpoints:
