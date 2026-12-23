@@ -1,0 +1,5 @@
+subject,reference,condition,start_s,channel,decision,native_car_ptp_uv,neighbor_ptp_ratio,median_abs_neighbor_r,max_native_step_uv,reason
+1071,extra_reference_sensitivity,EO,95,P1,hold_review,90.0,1.60,0.24,6.5,Localized step-like shift confirmed visually; origin uncertain
+1071,extra_reference_sensitivity,EO,100,P3,hold_review,59.9,1.01,0.28,7.5,Short transient; partly shared with nearby traces; origin uncertain
+1071,extra_reference_sensitivity,EO,115,C4,hold_review,132.3,1.35,0.35,18.0,Local baseline shift and high frequency activity; origin uncertain
+1071,extra_reference_sensitivity,SED,5,C4,hold_review,170.6,2.45,0.30,7.0,Large localized native excursion with step-like onset and decay; target channel must be retained

@@ -48,6 +48,8 @@ The previous cohort availability thus remains unchanged: two provisional OLS 20 
 
 Predeclare and evaluate a broader awake-recording search with the same fixed duration, segmentation, quality guards and deterministic selection rule in all conditions, while SED has only 60 s. Treat temporal-position sensitivity explicitly. Validate candidate windows with waveform review and consider a comparable independent validation before any inference. If matched data remain insufficient, report that limitation rather than weakening the gates to reach N=10.
 
+**Follow-up:** [extended awake-context feasibility](AWAKE_CONTEXT_REVIEW.md) preserves the earlier center-grid controls and tests the larger awake search space; no reference candidates were selected by outcome.
+
 ## Reproduce
 
 Starting from the verified source data and the baseline screen in [cohort QC checkpoint](COHORT_QC_CHECKPOINT.md):

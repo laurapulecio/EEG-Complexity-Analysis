@@ -1,0 +1,7 @@
+subject,reference,policy,duration_s,scope,EO_start_s,EC_start_s,SED_start_s,all_conditions_available
+1071,extra_reference_sensitivity,expanded,20,visual hold overlay only; any reselected intervals unreviewed,140.0,75.0,20.0,True
+1071,extra_reference_sensitivity,expanded,30,visual hold overlay only; any reselected intervals unreviewed,135.0,65.0,10.0,True
+1071,extra_reference_sensitivity,expanded,60,visual hold overlay only; any reselected intervals unreviewed,120.0,,,False
+1071,extra_reference_sensitivity,buffer_outside_awake,20,visual hold overlay only; any reselected intervals unreviewed,75.0,75.0,15.0,True
+1071,extra_reference_sensitivity,buffer_outside_awake,30,visual hold overlay only; any reselected intervals unreviewed,65.0,65.0,,False
+1071,extra_reference_sensitivity,buffer_outside_awake,60,visual hold overlay only; any reselected intervals unreviewed,35.0,,,False

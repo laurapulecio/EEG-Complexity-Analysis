@@ -9,6 +9,12 @@ test_robust_zero_mad (test_artifact_qc.ArtifactQCTests.test_robust_zero_mad) ...
 test_nonfinite_or_unaligned_input (test_artifacts.EOGRegressionTests.test_nonfinite_or_unaligned_input) ... ok
 test_recover_independent_signal_and_preserve_mean (test_artifacts.EOGRegressionTests.test_recover_independent_signal_and_preserve_mean) ... ok
 test_reject_constant_and_collinear_predictors (test_artifacts.EOGRegressionTests.test_reject_constant_and_collinear_predictors) ... ok
+test_annotation_projection_and_padding (test_awake_context.AwakeContextTests.test_annotation_projection_and_padding) ... ok
+test_disjoint_epoch_budget_is_not_a_contiguous_run (test_awake_context.AwakeContextTests.test_disjoint_epoch_budget_is_not_a_contiguous_run) ... ok
+test_frozen_baseline_matches_original_center_and_holds_new_excursion (test_awake_context.AwakeContextTests.test_frozen_baseline_matches_original_center_and_holds_new_excursion) ... ok
+test_grid_preserves_center_and_never_crosses_recording_edges (test_awake_context.AwakeContextTests.test_grid_preserves_center_and_never_crosses_recording_edges) ... ok
+test_window_center_priority_tie_and_no_stitch (test_awake_context.AwakeContextTests.test_window_center_priority_tie_and_no_stitch) ... ok
+test_zero_mad_novel_positive_excursion (test_awake_context.AwakeContextTests.test_zero_mad_novel_positive_excursion) ... ok
 test_training_feasibility_and_missing_model (test_cohort_qc_extension.ExtensionTests.test_training_feasibility_and_missing_model) ... ok
 test_verify_manifest_and_corruption (test_cohort_qc_extension.ExtensionTests.test_verify_manifest_and_corruption) ... ok
 test_equal_duration_different_starts (test_cohort_qc_extension.IndependentWindowTests.test_equal_duration_different_starts) ... ok
@@ -57,6 +63,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 57 tests in 1.120s
+Ran 63 tests in 1.490s
 
 OK (skipped=1)

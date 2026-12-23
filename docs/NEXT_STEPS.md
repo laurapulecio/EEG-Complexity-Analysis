@@ -15,6 +15,7 @@
 - [x] Compare balanced ocular ICA and revised OLS on blocked holdout; exclude pilot-specific Iz provisionally, pad reviewed probable artifact epochs, implement guarded 20/30 s candidates and temporal permutation-entropy sensitivity.
 - [x] Transfer the frozen automatic QC and balanced ocular fit comparison to the seven remaining participants, with explicit blocked-model and missingness records. No new common-start guarded 20 s candidates.
 - [x] Evaluate same-duration independent-start and localized-reference sensitivities without computing outcomes or changing primary exclusions.
+- [x] Corroborate seven new subjects' localized channel evidence and refit reference sensitivity; expand awake-recording context with frozen center-trained models and summarize continuous and separate spectral epoch-budget feasibility.
 - [ ] Resolve guarded vs exploratory selection; independently review raw localized/jump advisories and low-variance technical flags in new subjects, ocular correction, reference/exclusions and transient/filter boundary effects.
 - [ ] Confirm channel-level quality rules and reference convention, validate residual artifact handling across conditions/subjects; do not adopt pilot AutoReject (all SED epochs rejected in two participants). Resolve a balanced, continuous-window strategy before cohort inference.
 - [ ] Agree on scientifically justified segment selection, band definitions and entropy/scaling parameters; add sensitivity checks.
@@ -24,7 +25,8 @@
 - [ ] Run scientific features using an independently justified cohort protocol only where admissible; subject-level paired statistical comparisons if sufficient independent participants remain (avoid pseudoreplication); quantify uncertainty and multiplicity.
 - [x] Catalog all 44 manuscript versus workbook differences in the old Hurst table with keyed provenance, keep sources separate.
 - [ ] Determine historical discrepancies by raw reproduction or documented source confirmation; no arbitrary replacement of old numbers.
-- [ ] Add clean figures, methods, limitations, citations, dependency lock and a runnable example.
+- [x] Record exact package versions from the reference Linux/Python 3.12.16 run.
+- [ ] Add clean figures, methods, limitations, citations, hashed/cross-platform lock validation and a runnable example.
 - [ ] Review the private archive for demographics, other personal content, third-party material and attribution; exclude unapproved files from public version.
 - [x] Create a private working repository named EEG-Complexity-Analysis.
 - [ ] Choose license with Laura; make public only after review.

@@ -20,9 +20,10 @@ The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds00562
 | Finite-scale R/S, DFA1 and Higuchi diagnostics | Synthetic recovery, filter and surrogate controls; two-participant pilot, no long-memory claim |
 | Historical Hurst table reconciliation | 44 of 600 discrepant cells catalogued against manuscript; truth unresolved |
 | Electrode-locality review | Native-rate neighbor corroboration across seven extension subjects; eight additional reference candidates tested, no new matched 20 s participants |
+| Extended awake-recording QC | Five-minute awake recordings screened on the original grid with frozen center-trained OLS; see feasibility tables |
 | Statistical inference | Pending |
 
-The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md), and [matched spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md), and [finite-scale and historical Hurst diagnostics](docs/SCALING_PILOT.md), and [cohort QC checkpoint](docs/COHORT_QC_CHECKPOINT.md), and [electrode evidence and refit sensitivity](docs/ELECTRODE_EVIDENCE_REVIEW.md).
+The historical tables are preserved as observations from the original project, not newly computed signals. The proposed reanalysis intentionally changes several estimators and parameters; it is **not** an exact reproduction of the original scripts. See [technical audit](docs/AUDIT.md), [first real-data pilot](docs/PILOT_1010.md), [ocular-regression sensitivity](docs/EOG_SENSITIVITY_1010.md), [reference and residual artifact review](docs/REFERENCE_REVIEW_1010.md), [three-participant validation pilot](docs/VALIDATION_PILOT.md), [residual artifact rejection review](docs/ARTIFACT_REVIEW.md), and [balanced ICA and ordinal entropy pilot](docs/ICA_AND_ORDINAL_PILOT.md), and [matched spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md), and [finite-scale and historical Hurst diagnostics](docs/SCALING_PILOT.md), and [cohort QC checkpoint](docs/COHORT_QC_CHECKPOINT.md), and [electrode evidence and refit sensitivity](docs/ELECTRODE_EVIDENCE_REVIEW.md), and [extended awake-context QC](docs/AWAKE_CONTEXT_REVIEW.md).
 
 ## Setup
 
@@ -32,6 +33,13 @@ Use Python 3.10 or newer (3.12 used for the current core tests). Install the ful
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[eeg]'
+```
+
+For the exact package versions in the 23 December 2026 Linux x86_64 / Python 3.12.16 reference environment (not a cross-platform or hashed lock):
+
+```bash
+python -m pip install -r requirements-reference.txt
+python -m pip install --no-deps -e .
 ```
 
 Run the automated tests (the source workbook re-extraction test skips when the private archive is absent):

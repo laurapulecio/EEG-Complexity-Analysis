@@ -1,0 +1,15 @@
+subject,reference,status,parity,EO_train_eligible,EC_train_eligible,SED_train_eligible
+1010,frozen_previous,complete: exploratory QC only,True,,,
+1033,frozen_previous,complete: exploratory QC only,True,,,
+1046,frozen_previous,complete: exploratory QC only,True,,,
+1055,frozen_previous,complete: exploratory QC only,True,,,
+1055,extra_reference_sensitivity,complete: exploratory QC only,True,,,
+1057,frozen_previous,complete: exploratory QC only,True,,,
+1060,frozen_previous,complete: exploratory QC only,True,,,
+1062,frozen_previous,complete: exploratory QC only,True,,,
+1062,extra_reference_sensitivity,complete: exploratory QC only,True,,,
+1064,frozen_previous,blocked: insufficient center training,not_run,12.0,0.0,0.0
+1064,extra_reference_sensitivity,blocked: insufficient center training,not_run,12.0,12.0,0.0
+1067,frozen_previous,complete: exploratory QC only,True,,,
+1071,frozen_previous,complete: exploratory QC only,True,,,
+1071,extra_reference_sensitivity,complete: exploratory QC only,True,,,
