@@ -49,6 +49,8 @@ All summary values below are medians across participants, after averaging each p
 
 Rendered and checked both vector summary figures, including common y-scales across the two policy rows for every band. Overview inspection of the selected expanded SED plots (all six participants, five target channels and filtered EOG; 24 epochs total) shows slow excursions alongside faster activity. It is not an independent native-waveform expert review, and the source of slow activity cannot be established from the PSD. This is particularly important for delta: very large low-frequency power can reflect physiology, residual eye/movement or electrode drift, preprocessing effects, or a mixture. All selection policies and artifact screens were frozen before inspecting spectra; no post-outcome pruning was done. Full review of the selected awake and strict waveforms and robustness to residual slow artifacts remain necessary. The very short windows limit low-frequency resolution and the results do not validate original entropy/Hurst, establish a causal propofol effect, or prove a population effect.
 
+**Follow-up:** the [epoch-wise Shannon reanalysis](EPOCHWISE_SHANNON_REANALYSIS.md) reconstructs these exact epochs and verifies broadband spectral-power parity before calculating entropy.
+
 ## Reproduce
 
 Use the reference dependency versions and source manifest already in the repository. The script verifies source triplets individually, recomputes QC and fails instead of substituting subjects/epochs when the previous manifest disagrees.

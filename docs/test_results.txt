@@ -33,6 +33,11 @@ test_large_step_and_coincident_auxiliary (test_electrode_evidence.ElectrodeEvide
 test_nearest_never_uses_excluded_channel (test_electrode_evidence.ElectrodeEvidenceTests.test_nearest_never_uses_excluded_channel) ... ok
 test_recurrence_requires_same_epoch (test_electrode_evidence.ElectrodeEvidenceTests.test_recurrence_requires_same_epoch) ... ok
 test_step_relative_size_and_absolute_threshold (test_electrode_evidence.ElectrodeEvidenceTests.test_step_relative_size_and_absolute_threshold) ... ok
+test_affine_standardization_removes_scale_offset (test_epochwise_entropy.EpochwiseEntropyTests.test_affine_standardization_removes_scale_offset) ... ok
+test_common_edges_and_no_clipping (test_epochwise_entropy.EpochwiseEntropyTests.test_common_edges_and_no_clipping) ... ok
+test_hist_sum_equivalent_to_marginal_distribution (test_epochwise_entropy.EpochwiseEntropyTests.test_hist_sum_equivalent_to_marginal_distribution) ... ok
+test_known_distinct_epoch_histograms (test_epochwise_entropy.EpochwiseEntropyTests.test_known_distinct_epoch_histograms) ... ok
+test_same_hist_different_temporal_order (test_epochwise_entropy.EpochwiseEntropyTests.test_same_hist_different_temporal_order) ... ok
 test_invalid_overlaps_or_short_epochs (test_epochwise_spectral.EpochwiseSpectralTests.test_invalid_overlaps_or_short_epochs) ... ok
 test_mean_linear_power_and_units (test_epochwise_spectral.EpochwiseSpectralTests.test_mean_linear_power_and_units) ... ok
 test_offsets_and_gaps_do_not_create_spectral_power (test_epochwise_spectral.EpochwiseSpectralTests.test_offsets_and_gaps_do_not_create_spectral_power) ... ok
@@ -68,6 +73,6 @@ test_dwt_frequency_label_and_length (test_wavelets.WaveletTests.test_dwt_frequen
 test_morlet_localizes_frequency (test_wavelets.WaveletTests.test_morlet_localizes_frequency) ... ok
 
 ----------------------------------------------------------------------
-Ran 68 tests in 1.494s
+Ran 73 tests in 1.275s
 
 OK (skipped=1)
