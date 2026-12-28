@@ -39,10 +39,14 @@ def extract_table(path, metric, banded):
 
 def export_historical(archive, out):
     archive, out = Path(archive), Path(out)
+    if out.exists() and (not out.is_dir() or any(out.iterdir())):
+        raise ValueError("Historical output must be a fresh or empty directory")
+    # Validate every source workbook before creating any new output files.
+    extracted = [(filename, extract_table(archive/workbook, metric, banded))
+                 for workbook, filename, metric, banded in TABLES]
     out.mkdir(parents=True, exist_ok=True)
-    for workbook, filename, metric, banded in TABLES:
-        rows = extract_table(archive/workbook, metric, banded)
-        with (out/filename).open("w", newline="", encoding="utf-8") as f:
+    for filename, rows in extracted:
+        with (out/filename).open("x", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=list(rows[0]))
             writer.writeheader()
             writer.writerows(rows)

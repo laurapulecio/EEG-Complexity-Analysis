@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this exploratory research software, please cite this repository and the original OpenNeuro dataset."
+title: "EEG Complexity Across Wakefulness and Propofol Sedation"
+type: software
+authors:
+  - family-names: "Pulecio Barbosa"
+    given-names: "Laura Alejandra"
+repository-code: "https://github.com/laurapulecio/EEG-Complexity-Analysis"
+version: "1.0.0rc1"
+abstract: "Individual undergraduate physics project expanded into QC-aware descriptive EEG signal processing and complexity analysis; not a clinically validated or peer-reviewed study."
+references:
+  - type: data
+    title: "A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation"
+    authors:
+      - family-names: Bajwa
+        given-names: "Imad J."
+      - family-names: Nilsen
+        given-names: "Andre S."
+      - family-names: Skukies
+        given-names: René
+      - family-names: Aamodt
+        given-names: Arnfinn
+      - family-names: Ernst
+        given-names: Gernot
+      - family-names: Storm
+        given-names: "Johan F."
+      - family-names: Juel
+        given-names: "Bjørn E."
+    doi: "10.18112/openneuro.ds005620.v1.0.0"
+    url: "https://openneuro.org/datasets/ds005620/versions/1.0.0"
+    version: "1.0.0"
+    license: CC0-1.0

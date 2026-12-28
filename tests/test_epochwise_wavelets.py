@@ -2,6 +2,7 @@ import unittest
 import numpy as np
 
 from eegstudy.epochwise_wavelets import dwt_epoch, cwt_epoch, supported_core
+from eegstudy.time_frequency import morlet_intensity, dwt_core_margin, dyadic_reconstructions
 
 
 class EpochwiseWaveletTests(unittest.TestCase):
@@ -35,5 +36,26 @@ class EpochwiseWaveletTests(unittest.TestCase):
     def test_fail_on_short_epoch(self):
         with self.assertRaises(ValueError):cwt_epoch(np.ones(100))
         with self.assertRaises(ValueError):dwt_epoch(np.ones(100))
+
+    def test_reject_invalid_sampling_inputs(self):
+        x=np.ones(1250)
+        for fs in (0., -250., np.inf, np.nan):
+            for estimator in (dwt_epoch,cwt_epoch):
+                with self.subTest(fs=fs, estimator=estimator.__name__):
+                    with self.assertRaises(ValueError):estimator(x,fs=fs)
+        for fs in (np.nan,0.,np.inf):
+            with self.assertRaises(ValueError):dyadic_reconstructions(x,fs)
+            with self.assertRaises(ValueError):morlet_intensity(x,fs)
+        for level in (0,-1,2.5):
+            with self.assertRaises(ValueError):dwt_core_margin(level)
+
+    def test_reject_invalid_support_and_time_bins(self):
+        x=np.ones(1250);m=np.ones((2,100),bool)
+        for f in ([],[1.,np.nan],[1.,0.],[1.,125.]):
+            with self.assertRaises(ValueError):supported_core(f,m,250)
+        for grid in ([],[np.nan]):
+            with self.assertRaises(ValueError):morlet_intensity(x,250,grid)
+        for bin_seconds in (np.nan,np.inf,0.,.101):
+            with self.assertRaises(ValueError):cwt_epoch(x,bin_seconds=bin_seconds)
 
 if __name__=="__main__":unittest.main()

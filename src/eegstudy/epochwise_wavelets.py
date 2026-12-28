@@ -17,7 +17,9 @@ class DWTComponent:
 def dwt_epoch(x,fs=250.,level=6):
     """Mean squares in volts squared, with exact sum reconstruction check."""
     a=np.asarray(x,float)
-    if a.ndim!=1 or len(a)!=round(5*fs):raise ValueError("Expected one complete 5 s epoch")
+    if (a.ndim!=1 or not np.isfinite(fs) or fs<=0 or not np.isfinite(a).all()
+            or not np.isclose(5*fs,round(5*fs),rtol=0,atol=1e-10) or len(a)!=round(5*fs)):
+        raise ValueError("Expected one complete finite 5 s epoch")
     margin=dwt_core_margin(level,"db2")
     if 2*margin>=len(a):raise ValueError("No common DWT interior")
     result=dyadic_reconstructions(a,fs,level=level,wavelet="db2")
@@ -34,7 +36,10 @@ def dwt_epoch(x,fs=250.,level=6):
 def supported_core(frequencies,mask,fs,min_cycles=2.):
     """Require at least two complete nominal oscillations in the interior."""
     f=np.asarray(frequencies,float);m=np.asarray(mask,bool)
-    if f.ndim!=1 or m.ndim!=2 or m.shape[0]!=len(f) or fs<=0 or min_cycles<=0:
+    if (f.ndim!=1 or not f.size or not np.isfinite(f).all() or np.any(f<=0)
+            or m.ndim!=2 or m.shape[0]!=len(f) or not m.shape[1]
+            or not np.isfinite(fs) or fs<=0 or np.any(f>=fs/2)
+            or not np.isfinite(min_cycles) or min_cycles<=0):
         raise ValueError("Invalid CWT support inputs")
     n=m.sum(axis=1)
     cycles=n*f/fs
@@ -49,11 +54,16 @@ def cwt_epoch(x,fs=250.,frequencies=None,bin_seconds=.1):
     complete 5-s epoch without stitching or time-aligning distinct recordings.
     """
     a=np.asarray(x,float)
-    if a.ndim!=1 or len(a)!=round(5*fs):raise ValueError("Expected one complete 5 s epoch")
+    if (a.ndim!=1 or not np.isfinite(fs) or fs<=0 or not np.isfinite(a).all()
+            or not np.isclose(5*fs,round(5*fs),rtol=0,atol=1e-10) or len(a)!=round(5*fs)):
+        raise ValueError("Expected one complete finite 5 s epoch")
     grid=np.unique(np.r_[np.geomspace(.5,30,64),[2.,6.,10.,20.]]) if frequencies is None else np.asarray(frequencies,float)
-    f,scales,p,masks=morlet_intensity(a,fs,grid)
+    if not np.isfinite(bin_seconds) or bin_seconds<=0:
+        raise ValueError("Time-bin duration must be finite and positive")
     nbin=round(bin_seconds*fs)
-    if nbin<1 or len(a)%nbin:raise ValueError("Time-bin size must divide epoch exactly")
+    if nbin<1 or not np.isclose(bin_seconds*fs,nbin,rtol=0,atol=1e-10) or len(a)%nbin:
+        raise ValueError("Time-bin size must divide epoch exactly in whole samples")
+    f,scales,p,masks=morlet_intensity(a,fs,grid)
     rows={}
     for k,mask in masks.items():
         valid,n,cycles,ok=supported_core(f,mask,fs)

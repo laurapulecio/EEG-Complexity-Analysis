@@ -47,10 +47,10 @@ def dyadic_reconstructions(x,fs,level=8,wavelet="db2"):
     """
     import pywt
     x=np.asarray(x,dtype=float)
-    if x.ndim!=1 or not len(x) or not np.isfinite(x).all() or fs<=0:
+    if x.ndim!=1 or not len(x) or not np.isfinite(x).all() or not np.isfinite(fs) or fs<=0:
         raise ValueError("Expected finite sampled vector")
     w=pywt.Wavelet(wavelet)
-    if not 1<=level<=pywt.dwt_max_level(len(x),w.dec_len):raise ValueError("Invalid level")
+    if not isinstance(level,(int,np.integer)) or not 1<=level<=pywt.dwt_max_level(len(x),w.dec_len):raise ValueError("Invalid level")
     coeff=pywt.wavedec(x,w,mode="symmetric",level=level)
     out={}
     for name,i,lo,hi in [(f"A{level}",0,0.,fs/2**(level+1))]+[
@@ -62,6 +62,8 @@ def dyadic_reconstructions(x,fs,level=8,wavelet="db2"):
 def dwt_core_margin(level=8,wavelet="db2"):
     """Conservative analysis+synthesis support-based trimming heuristic, samples."""
     import pywt
+    if not isinstance(level,(int,np.integer)) or level<1:
+        raise ValueError("DWT level must be a positive integer")
     w=pywt.Wavelet(wavelet)
     return 2*(w.dec_len-1)*(2**level-1)
 
@@ -74,7 +76,9 @@ def morlet_intensity(x,fs,frequencies_hz=None):
     import pywt
     x=np.asarray(x,dtype=float)
     f=np.geomspace(.5,30,64) if frequencies_hz is None else np.asarray(frequencies_hz,dtype=float)
-    if x.ndim!=1 or not np.isfinite(x).all() or f.ndim!=1 or not np.isfinite(f).all() or np.any(np.diff(f)<=0) or np.any(f<=0) or np.any(f>=fs/2):
+    if (x.ndim!=1 or not x.size or not np.isfinite(x).all() or not np.isfinite(fs) or fs<=0
+            or f.ndim!=1 or not f.size or not np.isfinite(f).all() or np.any(np.diff(f)<=0)
+            or np.any(f<=0) or np.any(f>=fs/2)):
         raise ValueError("Invalid CWT inputs")
     wavelet="cmor1.5-1.0"
     scales=pywt.frequency2scale(wavelet,f/fs)

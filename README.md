@@ -1,8 +1,23 @@
 # EEG Complexity Across Wakefulness and Propofol Sedation
 
-**Private exploratory portfolio checkpoint, v0.1.0 — reproducible descriptive reanalysis; not a validated scientific study. Public release pending owner review.**
+**v1.0.0 release candidate · exploratory academic research software · not a validated clinical or scientific study.**
 
-An EEG signal-processing and nonlinear time-series analysis project examining ten participants in three conditions: eyes open (EO), eyes closed (EC), and propofol sedation (SED; acquisition sed2). Five channels (C3, C4, P3, P4, Fz) are selected. The original work investigated spectral content, wavelets, Shannon entropy and Hurst-like scaling.
+**Author:** Laura Alejandra Pulecio Barbosa. This project originated as an individual undergraduate physics assignment at Universidad Nacional de Colombia, Bogotá, and was subsequently expanded into a reproducible research portfolio. University affiliation describes the academic origin; it does not imply institutional endorsement.
+
+This project explores EEG signal processing and complexity measures across eyes-open rest (EO), eyes-closed rest (EC) and propofol sedation (SED; acquisition sed2). It implements a quality-controlled descriptive reanalysis of six participants (five in a stricter sensitivity analysis) drawn from ten reviewed participants, focusing on C3, C4, P3, P4 and Fz.
+
+## Key descriptive findings
+
+- **Welch PSD:** relative delta power increased under SED versus EO in all six selected participants (median paired +31.41 percentage points); the stricter five showed +27.44 pp. Relative alpha decreased even though absolute alpha power increased. Residual slow artifacts and reference effects remain possible explanations.
+- **Histogram Shannon entropy:** the median paired SED–EO change was +1.453 bits, but −0.006 bits after within-condition amplitude standardization. This is evidence of amplitude-distribution sensitivity, not an increase in temporal complexity.
+- **Wavelets:** db2 DWT and complex Morlet CWT were recomputed on independent, matched five-second epochs. The primary CWT support begins near 1.96 Hz; lower target scales are masked. Nominal DWT components are not physiological bands. CWT intensity is not calibrated PSD.
+- **Scaling:** R/S, DFA1 and Higuchi diagnostics are finite-scale exploratory estimates. Historical Hurst values have 44 unresolved discrepancies among 600 comparisons. No claim of long-range dependence or clinical significance is made.
+
+![Paired relative EEG band power, individual participants and medians](results/epochwise_psd/paired_relative_band_power.svg)
+
+![Group Morlet wavelet intensity by condition, unsupported scales masked](results/epochwise_wavelets/cwt_global_intensity.svg)
+
+The sample is small, nonrandom and conditional on frozen QC availability. No inferential statistics, causal or consciousness claims, or expert clinical artifact certification are provided. For exact numerical definitions, sensitivity analyses and limitations, see the linked method documents below.
 
 ## Data
 
@@ -30,12 +45,12 @@ The historical tables are preserved as observations from the original project, n
 
 ## Setup
 
-Use Python 3.10 or newer (3.12 used for the current core tests). Install the full EEG stack on a compatible local environment:
+Python 3.10+ is declared, with Linux/Python 3.12.16 used for the reference and release audit. Create an isolated environment and install the main EEG, QC and ICA extras for all scripts:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[eeg]'
+python -m pip install -e '.[eeg,qc,ica]'
 ```
 
 For the exact package versions in the 23 December 2026 Linux x86_64 / Python 3.12.16 reference environment (not a cross-platform or hashed lock):
@@ -49,7 +64,10 @@ Run the automated tests (the source workbook re-extraction test skips when the p
 
 ```bash
 python -m unittest discover -s tests -v
+python scripts/verify_release_tables.py
 ```
+
+The second command verifies committed summaries, frozen selection, source checksum ledger, CWT support and historical discrepancy count without downloading raw EEG. It does not replace a raw-data rerun.
 
 Rebuild historical results into a separate directory (requires the three original workbooks in the local, ignored archive; these are not part of the repository):
 
@@ -80,6 +98,17 @@ The analysis command refuses to overwrite an existing output directory. A succes
 
 The full-scalp reference and residual artifact pilot is separate from the unchanged baseline. Install the optional AutoReject dependencies and follow [the three-participant validation instructions](docs/VALIDATION_PILOT.md). The candidate reference/ocular procedure was evaluated on three subjects, but pooled automatic epoch rejection removed all sedated epochs in two. The amplitude-standardized entropy sensitivity demonstrated strong dependence on amplitude scale. The [residual artifact review](docs/ARTIFACT_REVIEW.md) adds explicit exclusion/review-hold masks and a deterministic matched-contiguous-window selector; no three-condition 30 s interval passes the guarded pilot rule. The [ICA/ordinal pilot](docs/ICA_AND_ORDINAL_PILOT.md) compares held-out ocular ICA to revised regression under documented channel/epoch exclusions; two participants provide exploratory guarded 20 s OLS excerpts, one provides an ICA excerpt, and none provides a guarded 30 s excerpt. The [spectral/wavelet pilot](docs/SPECTRAL_WAVELET_PILOT.md) regenerated Welch, db2 and Morlet summaries on those same windows, corrected the historical DWT and CWT frequency handling, and documented preprocessing and estimator sensitivity. The [scaling pilot](docs/SCALING_PILOT.md) validates R/S, DFA1 and Higuchi numerically against synthetic controls and documents scale, filter and phase-surrogate sensitivity; the historical 44 conflicting result cells are catalogued without altering the originals. The [cohort QC extension](docs/COHORT_QC_CHECKPOINT.md) verifies 90 source files across all ten participants and transfers the fixed screen/ocular protocol without feature computation; seven new subjects yield no common-start guarded 20 s interval. A different-start same-duration sensitivity is reported but not adopted. No final cohort protocol has been approved.
 
+## Reproduce the main results
+
+The definitive exploratory outputs are the frozen epoch-wise analyses, not the uncensored baseline CLI example above. The six-subject download is approximately 5.12 GB. Use fresh output directories.
+
+1. Follow [PSD reanalysis](docs/EPOCHWISE_PSD_REANALYSIS.md) to regenerate Welch estimates.
+2. Follow [Shannon reanalysis](docs/EPOCHWISE_SHANNON_REANALYSIS.md) to reconstruct matched epochs and amplitude entropy.
+3. Follow [wavelet reanalysis](docs/EPOCHWISE_WAVELET_REANALYSIS.md) to reproduce db2/Morlet analyses.
+4. See [finite-scale scaling diagnostics](docs/SCALING_PILOT.md) for the separate contiguous-window validation.
+
+Each downstream script verifies the frozen source selection and refuses mismatches. The committed CSV/figures are descriptive aggregate outputs; the original private workbooks are not needed for the main workflow.
+
 ## Layout
 
 - `src/eegstudy/` — proposed modular implementation and historical extraction
@@ -93,6 +122,10 @@ The full-scalp reference and residual artifact pilot is separate from the unchan
 - Original plots, scripts, manuscript and workbooks are preserved separately in the private local checkpoint; they are deliberately not committed.
 - `docs/` — audit and next steps
 
-## Provenance and publication
+## Citation and publication
+
+If you reuse the project, cite the author and repository using [CITATION.cff](CITATION.cff). Also cite the original dataset: Bajwa, I. J., Nilsen, A. S., Skukies, R., Aamodt, A., Ernst, G., Storm, J. F., and Juel, B. E., *A repeated awakening study exploring the capacity of complexity measures to capture dreaming during propofol sedation*, OpenNeuro ds005620 v1.0.0, [DOI: 10.18112/openneuro.ds005620.v1.0.0](https://doi.org/10.18112/openneuro.ds005620.v1.0.0), CC0. The source ethics approval is reported in the tagged metadata (REK 2015/1520); this repository does not claim independent ethics approval.
+
+See [release audit](docs/RELEASE_AUDIT.md) and [changelog](CHANGELOG.md).
 
 The original scripts and manuscript are archived separately, unchanged for reference, and are not executable project modules. The spreadsheets include ancillary material and are excluded from version control. The historical CSVs contain only study IDs, channels, conditions, aggregate feature values and source-row provenance; confirm derived-data sharing terms before changing repository visibility. No software license has been chosen. Do not upload the private archive, raw EEG or draft results blindly. Attribution, authorship, licensing and scientific interpretation must be reviewed before release. See the [public release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md).

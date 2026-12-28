@@ -18,3 +18,18 @@ figures/historical/
 *.vmrk
 *.npz
 *.npy
+
+# Local environments, credentials and private/downloaded signal formats
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv*/
+.audit-venv/
+*.edf
+*.bdf
+*.set
+*.fdt
+*.mat
+*.part

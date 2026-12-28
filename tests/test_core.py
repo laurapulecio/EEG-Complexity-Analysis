@@ -85,6 +85,14 @@ class CoreTests(unittest.TestCase):
             self.assertEqual(len(keys), len(expected))
             self.assertTrue(all(np.isfinite(float(r["value"])) for r in rows))
 
+    def test_historical_export_refuses_overwrite(self):
+        with tempfile.TemporaryDirectory() as d:
+            out=Path(d); sentinel=out/"amplitude_entropy.csv"
+            sentinel.write_text("original")
+            with self.assertRaises(ValueError):
+                export_historical(out/"missing_archive",out)
+            self.assertEqual(sentinel.read_text(),"original")
+
     @unittest.skipUnless((ROOT/"archive/original_2025/entropy_table.xlsx").is_file(),
                          "Private original workbooks not included")
     def test_historical_csv_rebuild(self):

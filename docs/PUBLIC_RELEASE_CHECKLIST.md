@@ -25,3 +25,7 @@ The reanalysis has reached a useful **exploratory research-code portfolio** chec
 - Wavelet scale support and nominal dyadic components are not hard EEG bands, and low-frequency approximations are not resolved spectral peaks. No claim of equivalence to the historical code or causal physiological interpretation.
 
 Suggested release wording: "Exploratory EEG signal processing and complexity analysis — reproducible, QC-aware descriptive reanalysis of a public propofol dataset, with documented limitations and historical-result reconciliation."
+
+## Release candidate audit (28 December 2026)
+
+See [release audit](RELEASE_AUDIT.md). The original author confirmed individual authorship. The repository remains private; the release branch contains citation, hardening, and independently reproduced wavelets and Shannon. Rights/permission to share historical outputs, license and explicit visibility approval remain owner decisions.
