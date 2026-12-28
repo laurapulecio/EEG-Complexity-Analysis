@@ -13,10 +13,10 @@ The reanalysis has reached a useful **exploratory research-code portfolio** chec
 
 ## Owner decisions before visibility change
 
-- [ ] Confirm publishable authorship, attribution and permission to share historical derived tables and historical provenance; the CC0 source dataset is distinct from the project's original materials. If uncertain, publish a new clean code/aggregate-only repository without the unapproved historical materials or history.
-- [ ] Select a software license (e.g., MIT for permissive code, if appropriate and authorized), and specify which materials the license covers. No license has been assigned on the owner's behalf.
-- [ ] Confirm source citation/terms, review repository metadata and remaining sensitive/proprietary content, then approve public visibility.
-- [ ] Update the README from private checkpoint to public exploratory release when the owner approves.
+- [x] Author confirmed sole academic authorship, no signed restrictive agreement, and permission to publish the derived results and provenance. The CC0 source dataset remains distinct.
+- [x] Author selected MIT for original software; the dataset and private archive are separate.
+- [x] Source citation and terms documented, targeted history/security review completed, and author explicitly approved public visibility.
+- [x] README updated for the public exploratory v1.0.0 software release.
 
 ## Scientific work that remains open even after a portfolio release
 
@@ -28,4 +28,4 @@ Suggested release wording: "Exploratory EEG signal processing and complexity ana
 
 ## Release candidate audit (28 December 2026)
 
-See [release audit](RELEASE_AUDIT.md). The original author confirmed individual authorship. The repository remains private; the release branch contains citation, hardening, and independently reproduced wavelets and Shannon. Rights/permission to share historical outputs, license and explicit visibility approval remain owner decisions.
+See [release audit](RELEASE_AUDIT.md). The original author confirmed individual authorship. The release audit documents citation, hardening, and independently reproduced wavelets and Shannon. On 28 December 2026 the author confirmed no signed restrictive agreement, approved sharing derived outputs under the stated scope, selected MIT for original code, and authorized public visibility.

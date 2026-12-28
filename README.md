@@ -1,6 +1,6 @@
 # EEG Complexity Across Wakefulness and Propofol Sedation
 
-**v1.0.0 release candidate · exploratory academic research software · not a validated clinical or scientific study.**
+**v1.0.0 · exploratory academic research software · not a validated clinical or scientific study.**
 
 **Author:** Laura Alejandra Pulecio Barbosa. This project originated as an individual undergraduate physics assignment at Universidad Nacional de Colombia, Bogotá, and was subsequently expanded into a reproducible research portfolio. University affiliation describes the academic origin; it does not imply institutional endorsement.
 
@@ -21,7 +21,7 @@ The sample is small, nonrandom and conditional on frozen QC availability. No inf
 
 ## Data
 
-The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds005620/versions/1.0.0), DOI [10.18112/openneuro.ds005620.v1.0.0](https://doi.org/10.18112/openneuro.ds005620.v1.0.0). This draft contains no raw signals. Download selected recordings with the SHA-256-verified acquisition script (see below). Preserve the BrainVision .vhdr/.vmrk/.eeg triplets. The tagged source metadata identifies CC0; the software license for this project remains undecided. See [data instructions](data/README.md). Confirm the dataset citation, license and participant-use terms before public release.
+The source is [OpenNeuro ds005620 v1.0.0](https://openneuro.org/datasets/ds005620/versions/1.0.0), DOI [10.18112/openneuro.ds005620.v1.0.0](https://doi.org/10.18112/openneuro.ds005620.v1.0.0). This repository contains no raw signals. Download selected recordings with the SHA-256-verified acquisition script (see below). Preserve the BrainVision .vhdr/.vmrk/.eeg triplets. The tagged source metadata identifies CC0. The original source code in this repository is licensed separately under the [MIT License](LICENSE). See [data instructions](data/README.md) and the [OpenNeuro terms](https://openneuro.org/terms); do not attempt reidentification.
 
 ## What is currently reproducible?
 
@@ -128,4 +128,4 @@ If you reuse the project, cite the author and repository using [CITATION.cff](CI
 
 See [release audit](docs/RELEASE_AUDIT.md) and [changelog](CHANGELOG.md).
 
-The original scripts and manuscript are archived separately, unchanged for reference, and are not executable project modules. The spreadsheets include ancillary material and are excluded from version control. The historical CSVs contain only study IDs, channels, conditions, aggregate feature values and source-row provenance; confirm derived-data sharing terms before changing repository visibility. No software license has been chosen. Do not upload the private archive, raw EEG or draft results blindly. Attribution, authorship, licensing and scientific interpretation must be reviewed before release. See the [public release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md).
+The original scripts and manuscript are archived separately, unchanged for reference, and are not executable project modules. The spreadsheets include ancillary material and are excluded from version control. The historical CSVs contain only study IDs, channels, conditions, aggregate feature values and source-row provenance; the author has approved sharing these derived results and provenance. The original software is distributed under the [MIT License](LICENSE); source dataset records remain subject to their separate CC0 attribution and use terms, and the private archive is not distributed. Do not redistribute raw individual recordings from this repository or misrepresent the exploratory results. See the [public release checklist](docs/PUBLIC_RELEASE_CHECKLIST.md).

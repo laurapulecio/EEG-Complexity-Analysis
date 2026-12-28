@@ -4,9 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "eeg-complexity-study"
-version = "1.0.0rc1"
+version = "1.0.0"
 description = "Exploratory reproducible EEG signal processing and complexity analysis across wakefulness and propofol sedation"
 readme = "README.md"
+license = {file = "LICENSE"}
 authors = [{name = "Laura Alejandra Pulecio Barbosa"}]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "pandas>=2,<3", "openpyxl>=3.1,<4", "matplotlib>=3.7,<4"]

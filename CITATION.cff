@@ -6,7 +6,9 @@ authors:
   - family-names: "Pulecio Barbosa"
     given-names: "Laura Alejandra"
 repository-code: "https://github.com/laurapulecio/EEG-Complexity-Analysis"
-version: "1.0.0rc1"
+version: "1.0.0"
+license: MIT
+date-released: 2026-12-28
 abstract: "Individual undergraduate physics project expanded into QC-aware descriptive EEG signal processing and complexity analysis; not a clinically validated or peer-reviewed study."
 references:
   - type: data

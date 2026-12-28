@@ -2,7 +2,7 @@
 
 ## Scope and verdict
 
-The candidate is a reproducible **exploratory research-code portfolio**, not a validated scientific or clinical study. Audited source snapshot: `55d4da5ceb5651292d06c496751911bf2e82e28e` (original private main). The candidate is intentionally kept private on a release branch until its owner confirms publication and licensing.
+The candidate is a reproducible **exploratory research-code portfolio**, not a validated scientific or clinical study. Audited source snapshot: `55d4da5ceb5651292d06c496751911bf2e82e28e` (original private main). The candidate was kept private on a release branch until the owner confirmed publication and licensing.
 
 ## Code and reproducibility
 
@@ -43,6 +43,6 @@ In addition to the 270 broadband PSD parity comparisons from each downstream rep
 
 - The owner confirmed the original project was completed and presented individually as an academic assignment at Universidad Nacional de Colombia. README and CFF credit Laura Alejandra Pulecio Barbosa; no institutional endorsement is implied.
 - The exact tagged dataset metadata declares CC0 and records the Norwegian ethics approval REK 2015/1520. Cite the dataset DOI and authors separately. OpenNeuro [terms](https://openneuro.org/terms) require appropriate permissions for secondary data analysis and prohibit reidentification. No attempt at reidentification was made; original records remain local.
-- UNAL's [Acuerdo 035 de 2003, Article 16](https://unal.edu.co/fileadmin/user_upload/docs/legal.pdf#page=6) and [institutional guidance on copyright](https://laboratorios.unal.edu.co/investigaci%C3%B3n/apoyo-a-la-investigaci%C3%B3n/comit%C3%A9s-asesores/propiedad-intelectual/derechos-de-autor) distinguish individual authorship from patrimonial rights, including formal agreements for student work. Confirm no assignment, financing/confidentiality agreement or other restriction applies. Confirm permission to share historical derived tables and provenance. Do not presume such rights.
-- Proposed software license is MIT for original authorized code only; it has not been granted pending owner confirmation. Dataset CC0 is separate from the source code and privately archived materials.
-- Next: owner rights/license approval, confirm final name and public sharing scope, finalize version 1.0.0, and explicitly authorize visibility change. No public release or push to main has been made.
+- UNAL's [Acuerdo 035 de 2003, Article 16](https://unal.edu.co/fileadmin/user_upload/docs/legal.pdf#page=6) and [institutional guidance on copyright](https://laboratorios.unal.edu.co/investigaci%C3%B3n/apoyo-a-la-investigaci%C3%B3n/comit%C3%A9s-asesores/propiedad-intelectual/derechos-de-autor) distinguish individual authorship from patrimonial rights, including formal agreements for student work. The author confirmed that she did not sign a restrictive agreement and approved public sharing of the derived tables and provenance. This is an author confirmation, not independent legal adjudication.
+- The author selected MIT for original authorized code only. Dataset CC0 is separate from the source code and privately archived materials.
+- On 28 December 2026 the author confirmed the stated publication scope, software license, and explicit authorization to finalize version 1.0.0 and change visibility. The scientific limitations above remain unchanged.
